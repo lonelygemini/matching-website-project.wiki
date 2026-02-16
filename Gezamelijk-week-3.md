@@ -31,6 +31,8 @@ Wanneer ik interessante vacatures tegenkom, wil ik deze kunnen toevoegen aan mij
 - Filteren voor betere match
 Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen instellen (zoals locatie, salaris en type dienstverband) zodat ik een betere en relevantere match krijg.
 
+***
+
 
 ## Hoe wij github gaan gebruiken:
 
