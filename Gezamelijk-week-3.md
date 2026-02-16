@@ -1,5 +1,5 @@
 # Week 3- conceptualiseren
-## # Ideeën voor concept:
+## Ideeën voor concept:
 
 * Google books
 De gebruiker geeft aan in wat voor sfeer hij zit en wat voor genre hij leuk vind. Dan word hij automatisch gematcht aan boeken. Deze zijn als favorieten op te slaan. 
