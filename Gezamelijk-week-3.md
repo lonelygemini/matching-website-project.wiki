@@ -24,3 +24,6 @@ Job story:
 
 
 ## Hoe wij github gaan gebruiken:
+
+- Commit message: Deze gaan wij duidelijk gebruiken. Bijvoorbeeld 'inlog toegevoegd' of 'stijlen toegeveogd'
+***
