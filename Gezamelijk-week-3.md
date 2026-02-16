@@ -19,11 +19,20 @@ De gebruiker geeft aan in wat voor sfeer hij zit en wat voor genre hij leuk vind
 Wij hebben er voor gekozen om door te gaan van het idee voor banen. Deze vinden wij origineel en een goede uitdaging.   
 
 Job story:
-1. Ik wil een baan zoeken die bij mij past
-2. 
+- Registreren
+Wanneer ik de website voor het eerst bezoek, wil ik mij kunnen registreren zodat ik een persoonlijk account kan aanmaken en gebruik kan maken van alle functies.
+
+- Salaris filter
+Wanneer ik vacatures zoek, wil ik mijn gewenste salaris kunnen instellen zodat ik alleen banen zie die aansluiten bij mijn financiële verwachtingen.
+
+- Favorieten opslaan
+Wanneer ik interessante vacatures tegenkom, wil ik deze kunnen toevoegen aan mijn favorieten zodat ik ze later eenvoudig kan terugvinden en vergelijken.
+
+- Filteren voor betere match
+Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen instellen (zoals locatie, salaris en type dienstverband) zodat ik een betere en relevantere match krijg.
 
 
 ## Hoe wij github gaan gebruiken:
 
-- Commit message: Deze gaan wij duidelijk gebruiken. Bijvoorbeeld 'inlog toegevoegd' of 'stijlen toegeveogd'
+- Commit message: Deze gaan wij duidelijk gebruiken. Bijvoorbeeld 'inlog toegevoegd' of 'css toegevoegd'
 ***
