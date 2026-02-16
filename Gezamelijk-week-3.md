@@ -1,5 +1,8 @@
 # Week 3- conceptualiseren
-## Ideeën voor concept:
+
+
+## Concept ontwikkelen
+###Ideeën voor concept:
 
 * Google books
 De gebruiker geeft aan in wat voor sfeer hij zit en wat voor genre hij leuk vind. Dan word hij automatisch gematcht aan boeken. Deze zijn als favorieten op te slaan. 
@@ -12,9 +15,12 @@ De gebruiker geeft aan in wat voor sfeer hij zit en wat voor genre hij leuk vind
 
 
 
-## Gekozen idee:
+### Gekozen idee:
 Wij hebben er voor gekozen om door te gaan van het idee voor banen. Deze vinden wij origineel en een goede uitdaging.   
 
 Job story:
 1. Ik wil een baan zoeken die bij mij past
 2. 
+
+
+## Hoe wij github gaan gebruiken:
