@@ -36,3 +36,40 @@ Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen in
 
 - Commit message: Deze gaan wij duidelijk gebruiken. Bijvoorbeeld 'inlog toegevoegd' of 'css toegevoegd'
 ***
+
+
+## Scherm ontwerpen:
+### Pagina 1: Home
+- Welkom pagina
+- Registreren of login
+
+### Pagina 2: Registreren
+- aanmeld formulier: naam, leeftijd, geboortedatum, woonplaats, e-mail & wachtwoord.
+- aanmeld knop
+
+### Pagina 3: Login
+- E-mail & wachtwoord
+- login knop
+
+### Pagina 4: Homepagina 
+- Zoekbalk met vind je baan 
+- Een voorbeeld van filter optie
+
+### Pagina 4: Filteren baan
+- Links filterbalk (filter opties en dan een knop met filters toepassen)
+- Rechts de banen opties
+- Knop op baan op te slaan als favorieten of meer over lezen
+
+### Pagina 5: Detail pagina van een baan
+- Algemene uitleg en knop om toe te voegen als favoriet. 
+- Andere banen die hier op lijken
+
+### Pagina 6: Account beheren
+- Account informatie 
+- Naar favorieten gaan
+- Informatie aanpassen
+
+### Pagina 7: Favorieten
+- Alle banen die hebt toegevoegd als favoriet. 
+- Link naar meer banen zoeken door filteren.
+
