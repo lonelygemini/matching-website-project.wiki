@@ -36,7 +36,7 @@ Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen in
 
 - Commit message: Deze gaan wij duidelijk gebruiken. Bijvoorbeeld 'inlog toegevoegd' of 'css toegevoegd'
 - Branch: branches heten feat/... voor features of fix/... voor errors. We gebruiken branches voor verschillende features ipv teamlid namen voor meer overzicht.
-- Pull request: Wanneer een teamlid klaar is met haar branch en deze wil samenvoegen met de main is het belangrijk dat alle andere teamleden gaan controleren 
+- Pull request: Wanneer een teamlid klaar is met haar branch en deze wil samenvoegen met de main is het belangrijk dat alle andere teamleden gaan controleren of de code juist is. Wanneer iedereen akkoord heeft gegeven kan deze samengevoegd worden. 
 
 
 ***
