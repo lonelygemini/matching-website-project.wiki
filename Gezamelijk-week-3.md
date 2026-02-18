@@ -52,6 +52,9 @@ Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen in
 - Welkom pagina
 - Registreren of login
 
+<img width="1280" height="832" alt="Home" src="https://github.com/user-attachments/assets/bf6636b2-521a-4edb-9611-8b0de6c25c9e" />
+
+
 ### Pagina 2: Registreren
 - aanmeld formulier: naam, leeftijd, geboortedatum, woonplaats, e-mail & wachtwoord.
 - aanmeld knop
