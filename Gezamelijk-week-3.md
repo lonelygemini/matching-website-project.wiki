@@ -77,7 +77,8 @@ Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen in
 - Links filterbalk (filter opties en dan een knop met filters toepassen)
 - Rechts de banen opties
 - Knop op baan op te slaan als favorieten of meer over lezen
-<img width="1280" height="1167" alt="Detail pagina baan" src="https://github.com/user-attachments/assets/3b679769-bf40-48e9-81aa-e44f53a0f753" />
+<img width="1280" height="1241" alt="FIlteren" src="https://github.com/user-attachments/assets/49421c49-d6c1-4ba8-9673-85e44ea74740" />
+
 <img width="1280" height="1241" alt="FIlteren-2" src="https://github.com/user-attachments/assets/8e819d26-9ab1-48fa-8535-0e7cb1a8a41d" />
 
 
