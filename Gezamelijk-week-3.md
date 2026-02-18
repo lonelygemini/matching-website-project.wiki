@@ -18,7 +18,7 @@ De gebruiker geeft aan in wat voor sfeer hij zit en wat voor genre hij leuk vind
 ### Gekozen idee:
 Wij hebben er voor gekozen om door te gaan van het idee voor banen. Deze vinden wij origineel en een goede uitdaging.   
 
-Job story:
+**Job story:**
 - Registreren
 Wanneer ik de website voor het eerst bezoek, wil ik mij kunnen registreren zodat ik een persoonlijk account kan aanmaken en gebruik kan maken van alle functies.
 
@@ -30,6 +30,9 @@ Wanneer ik interessante vacatures tegenkom, wil ik deze kunnen toevoegen aan mij
 
 - Filteren voor betere match
 Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen instellen (zoals locatie, salaris en type dienstverband) zodat ik een betere en relevantere match krijg.
+
+**Stijlblad:**
+<img width="1469" height="3307" alt="Stijlblad" src="https://github.com/user-attachments/assets/3a9feae1-5a9c-477f-9252-2c448719c40b" />
 
 ***
 
