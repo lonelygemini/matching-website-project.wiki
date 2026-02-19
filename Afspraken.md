@@ -7,6 +7,6 @@
 
 **Mergen:** Wanneer er een pull request naar de main gedaan moet worden, moeten er 2 andere teamleden deze aanvraag goedkeuren voordat het doorgestuurd word naar de main.
 
-**issues: **Als er een open taak is of een error die opgelost moeten worden. Maak je dit aan in de issues en leg uitgebreid uit, geef ook aan welk team lid deze taak krijgt. De issue krijgt een # met nummer, dit kan toegevoegd worden aan de projects board.
+**issues:** Als er een open taak is of een error die opgelost moeten worden. Maak je dit aan in de issues en leg uitgebreid uit, geef ook aan welk team lid deze taak krijgt. De issue krijgt een # met nummer, dit kan toegevoegd worden aan de projects board.
 
 **Projects:** Dit is een trello board met overzicht wat er gedaan moet worden en wie wat gaat doen. Als je een open task aan maakt koppel je dit aan een issue door # te gebruiken met het juiste nummer. Hierdoor word het overzichtelijk wie wat gaat doen en wat er af moet zijn.
