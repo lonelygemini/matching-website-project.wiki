@@ -36,9 +36,11 @@ Wanneer ik vacatures zoek, wil ik mijn gewenste salaris kunnen instellen zodat i
 Wanneer ik interessante vacatures tegenkom, wil ik deze kunnen toevoegen aan mijn favorieten zodat ik ze later eenvoudig kan terugvinden en vergelijken.
 
 - Filteren voor betere match
-Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen instellen (zoals locatie, salaris en type dienstverband) zodat ik een betere en relevantere match krijg.
+1. Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen instellen (zoals locatie, salaris en type dienstverband) zodat ik een betere en relevantere match krijg.
+2. Wanneer ik zoek naar een nieuwe baan, wil ik kunnen filteren op het aantal verplichte dagen op kantoor, zodat ik een baan vind die past bij mijn gewenste balans tussen thuiswerken en reizen.
+3. Wanneer ik een complexe set filters heb ingesteld, wil ik deze zoekopdracht kunnen opslaan, zodat ik de volgende keer niet alles opnieuw hoef in te stellen.
+4. Wanneer ik in een internationale omgeving wil werken, wil ik kunnen filteren op de voertaal op de werkvloer (bijv. Engels of Nederlands), zodat ik me prettig voel bij de dagelijkse communicatie.
 
-- 
 
 **Stijlblad:**
 <img alt="Stijlblad" src="https://github.com/user-attachments/assets/3a9feae1-5a9c-477f-9252-2c448719c40b" />
