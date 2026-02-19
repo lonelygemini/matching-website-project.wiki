@@ -32,7 +32,7 @@ Wanneer ik interessante vacatures tegenkom, wil ik deze kunnen toevoegen aan mij
 Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen instellen (zoals locatie, salaris en type dienstverband) zodat ik een betere en relevantere match krijg.
 
 **Stijlblad:**
-<img width="1469" height="3307" alt="Stijlblad" src="https://github.com/user-attachments/assets/3a9feae1-5a9c-477f-9252-2c448719c40b" />
+<img alt="Stijlblad" src="https://github.com/user-attachments/assets/3a9feae1-5a9c-477f-9252-2c448719c40b" />
 
 ***
 
