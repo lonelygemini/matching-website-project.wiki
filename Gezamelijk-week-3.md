@@ -55,25 +55,25 @@ Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen in
 - Welkom pagina
 - Registreren of login
 
-<img width="1280" height="832" alt="Home" src="https://github.com/user-attachments/assets/e766088b-e21f-4204-853d-df3e2cae9630" />
+<img alt="Home" src="https://github.com/user-attachments/assets/e766088b-e21f-4204-853d-df3e2cae9630" />
 
 
 ### Pagina 2: Registreren
 - aanmeld formulier: naam, leeftijd, geboortedatum, woonplaats, e-mail & wachtwoord.
 - aanmeld knop
-<img width="1280" height="832" alt="Registreren" src="https://github.com/user-attachments/assets/515b7c51-de83-4a57-bfd9-fe03467663c3" />
+<img alt="Registreren" src="https://github.com/user-attachments/assets/515b7c51-de83-4a57-bfd9-fe03467663c3" />
 
 
 ### Pagina 3: Login
 - E-mail & wachtwoord
 - login knop
-<img width="1280" height="832" alt="Log-in" src="https://github.com/user-attachments/assets/a4aaa9d4-f083-466b-8c9d-13af85f6b486" />
+<img alt="Log-in" src="https://github.com/user-attachments/assets/a4aaa9d4-f083-466b-8c9d-13af85f6b486" />
 
 
 ### Pagina 4: Homepagina 
 - Zoekbalk met vind je baan 
 - Een voorbeeld van filter optie
-<img width="1280" height="1241" alt="FIlteren-1" src="https://github.com/user-attachments/assets/e11ecdd0-ab0b-402d-aa9a-929792c39eb8" />
+<img alt="FIlteren-1" src="https://github.com/user-attachments/assets/e11ecdd0-ab0b-402d-aa9a-929792c39eb8" />
 
 
 ### Pagina 4: Filteren baan
@@ -82,27 +82,27 @@ Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen in
 - Knop op baan op te slaan als favorieten of meer over lezen
 <img width="1280" height="1241" alt="FIlteren" src="https://github.com/user-attachments/assets/49421c49-d6c1-4ba8-9673-85e44ea74740" />
 
-<img width="1280" height="1241" alt="FIlteren-2" src="https://github.com/user-attachments/assets/8e819d26-9ab1-48fa-8535-0e7cb1a8a41d" />
+<img alt="FIlteren-2" src="https://github.com/user-attachments/assets/8e819d26-9ab1-48fa-8535-0e7cb1a8a41d" />
 
 
 
 ### Pagina 5: Detail pagina van een baan
 - Algemene uitleg en knop om toe te voegen als favoriet. 
 - Andere banen die hier op lijken
-<img width="1280" height="1167" alt="Detail pagina baan" src="https://github.com/user-attachments/assets/f4ade69a-7e8a-45b7-9cea-9ef3559dd266" />
+<img alt="Detail pagina baan" src="https://github.com/user-attachments/assets/f4ade69a-7e8a-45b7-9cea-9ef3559dd266" />
 
 
 ### Pagina 6: Account beheren
 - Account informatie 
 - Naar favorieten gaan
 - Informatie aanpassen
-<img width="1280" height="832" alt="Account management" src="https://github.com/user-attachments/assets/f5859ccd-6ff9-4afa-9126-51a95df0462c" />
+<img alt="Account management" src="https://github.com/user-attachments/assets/f5859ccd-6ff9-4afa-9126-51a95df0462c" />
 
 
 ### Pagina 7: Favorieten
 - Alle banen die hebt toegevoegd als favoriet. 
 - Link naar meer banen zoeken door filteren.
-<img width="1280" height="832" alt="Favorieten" src="https://github.com/user-attachments/assets/341373b3-ad23-4949-b657-ea5d31caf6df" />
-<img width="1280" height="832" alt="Favorieten-1" src="https://github.com/user-attachments/assets/5d410758-14c1-4742-83cf-83f1d4bc4ee1" />
+<img alt="Favorieten" src="https://github.com/user-attachments/assets/341373b3-ad23-4949-b657-ea5d31caf6df" />
+<img alt="Favorieten-1" src="https://github.com/user-attachments/assets/5d410758-14c1-4742-83cf-83f1d4bc4ee1" />
 
 
