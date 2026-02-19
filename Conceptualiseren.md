@@ -28,8 +28,18 @@ Wanneer ik de website voor het eerst bezoek, wil ik mij kunnen registreren zodat
 - Salaris filter
 Wanneer ik vacatures zoek, wil ik mijn gewenste salaris kunnen instellen zodat ik alleen banen zie die aansluiten bij mijn financiële verwachtingen.
 
+Wanneer ik vacatures zoek, wil ik een maximaal en minimaal salaris kunnen instellen zodat ik alle opties kan zien die passen bij mijn financiële verwachtingen. 
+
+Wanneer ik een baan heb gevonden maar het salaris is niet naar verwachting, wil ik en bod kunnen plaatsen voor een beter salaris zodat ik wel een salaris kan vinden die bij mij pas. 
+
+
+
+
 - Favorieten opslaan
 Wanneer ik interessante vacatures tegenkom, wil ik deze kunnen toevoegen aan mijn favorieten zodat ik ze later eenvoudig kan terugvinden en vergelijken.
+
+Wanneer ik een baan heb gevonden, wil ik mijn andere favoriet opgeslagen banen kunnen verwijderen om zo overzicht te creëren. 
+
 
 - Filteren voor betere match
 Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen instellen (zoals locatie, salaris en type dienstverband) zodat ik een betere en relevantere match krijg.
