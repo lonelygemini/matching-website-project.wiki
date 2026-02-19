@@ -16,7 +16,10 @@ De gebruiker geeft aan in wat voor sfeer hij zit en wat voor genre hij leuk vind
 
 
 ### Gekozen idee:
-Wij hebben er voor gekozen om door te gaan van het idee voor banen. Deze vinden wij origineel en een goede uitdaging.   
+Wij hebben er voor gekozen om door te gaan van het _idee voor banen_. Deze vinden wij origineel en een goede uitdaging.   
+
+**Doelgroep en device**
+Ons doelgroep
 
 **Job story:**
 - Registreren
@@ -94,3 +97,14 @@ Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen in
 <img alt="Favorieten-1" src="https://github.com/user-attachments/assets/5d410758-14c1-4742-83cf-83f1d4bc4ee1" />
 
 
+
+***
+
+
+## Feedback:
+- Meer job stories
+- Programma van eisen toevoegen
+- Wiki pagina’s overzichtelijk indelen
+- Doelgroep en device toevoegen
+- Hoe gaan we data opslaan/ waar halen we het vandaan
+- Extra ideeën in MOSCOW: Users matchen met elkaar
