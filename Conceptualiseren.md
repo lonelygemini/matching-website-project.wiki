@@ -23,26 +23,22 @@ Ons doelgroep
 
 **Job story:**
 - Registreren
-Wanneer ik de website voor het eerst bezoek, wil ik mij kunnen registreren zodat ik een persoonlijk account kan aanmaken en gebruik kan maken van alle functies.
+1. Wanneer ik de website voor het eerst bezoek, wil ik mij kunnen registreren zodat ik een persoonlijk account kan aanmaken en gebruik kan maken van alle functies.
+2. Wanneer ik een account aanmaak, wil ik kunnen aangeven of mijn profiel zichtbaar is voor werkgevers zodat ik anoniem kan blijven zolang ik alleen aan het oriënteren ben.
+3. Wanneer ik mij wil aanmelden, wil ik kunnen inloggen met mijn LinkedIn of Google account, zodat ik niet een nieuw wachtwoord hoef te onthouden en mijn basisgegevens direct gekoppeld zijn.
+4. Wanneer ik mij registreer, wil kunnen aangeven hoe vaak ik updates wil ontvangen, zodat mijn mailbox niet overstroomt maar ik wel op de hoogte kan blijven.
+5. Wanneer ik mijn inloggegevens ben vergeten, wil ik op een veilige en snelle manier mijn wachtwoord kunnen herstellen, zodat ik niet de toegang tot mijn opgeslagen favorieten verlies.
 
 - Salaris filter
 Wanneer ik vacatures zoek, wil ik mijn gewenste salaris kunnen instellen zodat ik alleen banen zie die aansluiten bij mijn financiële verwachtingen.
 
-Wanneer ik vacatures zoek, wil ik een maximaal en minimaal salaris kunnen instellen zodat ik alle opties kan zien die passen bij mijn financiële verwachtingen. 
-
-Wanneer ik een baan heb gevonden maar het salaris is niet naar verwachting, wil ik en bod kunnen plaatsen voor een beter salaris zodat ik wel een salaris kan vinden die bij mij pas. 
-
-
-
-
 - Favorieten opslaan
 Wanneer ik interessante vacatures tegenkom, wil ik deze kunnen toevoegen aan mijn favorieten zodat ik ze later eenvoudig kan terugvinden en vergelijken.
 
-Wanneer ik een baan heb gevonden, wil ik mijn andere favoriet opgeslagen banen kunnen verwijderen om zo overzicht te creëren. 
-
-
 - Filteren voor betere match
 Wanneer ik ben ingelogd en naar vacatures zoek, wil ik mijn voorkeuren kunnen instellen (zoals locatie, salaris en type dienstverband) zodat ik een betere en relevantere match krijg.
+
+- 
 
 **Stijlblad:**
 <img alt="Stijlblad" src="https://github.com/user-attachments/assets/3a9feae1-5a9c-477f-9252-2c448719c40b" />
