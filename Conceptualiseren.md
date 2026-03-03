@@ -19,7 +19,8 @@ De gebruiker geeft aan in wat voor sfeer hij zit en wat voor genre hij leuk vind
 Wij hebben er voor gekozen om door te gaan van het _idee voor banen_. Deze vinden wij origineel en een goede uitdaging.   
 
 **Doelgroep en device**
-Ons doelgroep
+
+Ons doelgroep waar wij op gaan richten op baanzoekende mensen tussen de 20 en 35 jaar. Dit zijn jong volwassenen die klaar zijn met studie of cursussen die op zoek zijn naar een baan voor langere tijd. Voor de website zullen wij focussen op desktop, omdat die het meest gebruikt word om op zoek te gaan naar sollicitaties. Als we extra tijd hebben zullen we ervoor zorgen dat alle pagina's responsive zijn voor een betere gebruikerservaring. 
 
 **Job story:**
 - Registreren
