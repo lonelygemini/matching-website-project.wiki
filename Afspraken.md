@@ -12,6 +12,9 @@
 **Projects:** Dit is een trello board met overzicht wat er gedaan moet worden en wie wat gaat doen. Als je een open task aan maakt koppel je dit aan een issue door # te gebruiken met het juiste nummer. Hierdoor word het overzichtelijk wie wat gaat doen en wat er af moet zijn.
 
 # Code standaarden regels:
-**Taal** We coderen in het Engels, omdat onze API ook in het Engels is. 
-**CSS styling:** Voor de CSS styling willen we alle algemene styling in de root zetten. We maken tijdens de styling gebruik van :nth-of-type om dingen aan te roepen. Ook maken we gebruik van verschillende classes om dingen op een andere manier te stylen dan de algemene styling. 
-**HTML code** De HTML willen we gestructureerd houden door gebruikt te maken van tabs. 
+**Taal** We coderen in het Engels, omdat onze API ook in het Engels is. Dit maak alles overzichtelijker. 
+
+**CSS styling:** Voor de CSS styling willen we alle algemene styling in de root zetten. We maken tijdens de styling gebruik van :nth-of-type om dingen aan te roepen. Ook maken we gebruik van verschillende classes (zo min mogelijk) om dingen op een andere manier te stylen dan de algemene styling. 
+
+**HTML code** De HTML willen we gestructureerd houden door gebruikt te maken van tabs. Wij gebruiken geen divs, mits dat nodig is voor flexbox. 
+Wij zullen alt gebruiken om te zorgen dat de code toegankelijk is. 
