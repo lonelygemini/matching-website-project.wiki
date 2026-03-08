@@ -1,8 +1,27 @@
-In week 4 zijn we begonnen aan ons gezamelijke project. 
+# Wiki - Marèll Bouhof
 
-Wat ik heb gedaan:
-* Visual studio code opgezet
-* CSS standards opgezet
-* Gewerkt aan de schermen & stijlblad opgemaakt
-* Database gekoppelt aan VSC
-* Sitemap gemaakt
+## Week 4
+In week 4 zijn we begonnen aan ons gezamelijke project. Ik heb de taak op mij genomen om de algemene code te schrijven waarmee wij allemaal aan de slag kunnen op onze eigen branch. Gezamelijk hebben we afspraken gemaakt voor GitHub en de code, dit hebben we tot nu toe samengesteld uit onze eigen ervaring en het advies uit het lesmateriaal. Ik denk dat wanneer we bezig zijn met de code er meer regels gaan vormen. 
+
+### Algemene code & css
+Julia W heeft de GitHub aangemaakt en ik heb een file gemaakt die geconnect is aan de main voor de code. De express setup & MongoDB setup heb ik gekopieerd van de lesopdrachten die werkte. Wanneer dit werkte heb ik de algemene css toegevoegd en het pull request aangevraagd voor de main. Dit ging goed.
+
+Omdat ik nog niet zo goed gecommuniceerd had over de branches heeft Julia W wat code toegevoegd in de main, terwijl ik daarin aan het werken was voor de algemene code. Hierdoor kregen we een conflict, ik heb hier 20 minuten met Sonja aangezeten en uiteindelijk ook 10 minuten met Ivo. 
+
+Gelukkig begrijp ik nu waar de fout lag, we hebben alle aanpassingen verwijderd en de main op slot gezet. Vervolgens heeft iedereen een nieuwe file gemaakt met hun eigen branch en de main opgehaald. Ik kreeg error dat ik niet met GitHub kon connecten, Sonja zei dat ik de data met een zip moest downloaden terwijl Ivo zei dat ik beter alles kon verwijderen en even helemaal opnieuw moest starten. 
+
+Het tweede werkte het beste. Hierdoor heeft mijn team wel geleerd dat we echt alleen in onze eigen branches moeten werken. Ik ben blij dat dit aan het begin van het project gebeurden en niet wanneer we al alle code hadden. 
+
+**Meer classes gebruiken**
+Uit de feedback van week 4 kwam naar voren dat beter meer classes kunnen gebruiken van nth-of-type. Dit komt voornamelijk omdat we dynamische pagina's maken en de volgorde dus kan veranderen, dan gaat de css op de verkeerde section of element zitten. 
+
+### Database gekoppelt aan VSC
+Door het conflict met de branches was ik mijn code naar de database verloren. Ik kreeg steeds een foutmelding dat hij niet kon connecten, uiteindelijk bleek het een klein typfoutje in de .env te zijn. Ik heb hier wel goed van geleerd hoe je kan zien waar de fout lag. Door de data uit Mongo naast de data in .env te zetten kon ik duidelijk zien waar de typfout lag. 
+
+### Gewerkt aan de schermen & stijlblad opgemaakt
+Samen hebben we bedacht wat voor schermen er nodig zijn. Ik heb deze samen met Julia P ontworpen en ik heb een stijlblad in overleg gemaakt. Dit ging heel voorspoedig en we waren het gelijk met elkaar eens. We wouden hier allemaal niet te veel in blijven hangen, omdat we de code en het maken belangrijker vinden. 
+
+### Sitemap gemaakt
+Uit de feedback van week 3 gaf Ivo aan dat heb misschien handig is om een sitemap te maken. Dit hebben we ook gemaakt, vooral omdat dit handig  is om te begrijpen hoe de routes gaan werken in de code. Dit maakt het visueel overzichtelijk voor ons allemaal. 
+
+
