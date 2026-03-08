@@ -12,6 +12,12 @@ Gelukkig begrijp ik nu waar de fout lag, we hebben alle aanpassingen verwijderd 
 
 Het tweede werkte het beste. Hierdoor heeft mijn team wel geleerd dat we echt alleen in onze eigen branches moeten werken. Ik ben blij dat dit aan het begin van het project gebeurden en niet wanneer we al alle code hadden. 
 
+<img width="881" height="732" alt="Scherm­afbeelding 2026-03-08 om 14 20 06" src="https://github.com/user-attachments/assets/210e2c03-60bd-4393-a994-d17b99ed7f7f" />
+<img width="500" height="697" alt="Scherm­afbeelding 2026-03-08 om 14 20 56" src="https://github.com/user-attachments/assets/ab315bde-a519-42f8-b5ce-5c807525b570" />
+<img width="672" height="700" alt="Scherm­afbeelding 2026-03-08 om 14 20 25" src="https://github.com/user-attachments/assets/c72599a0-121d-443e-b3f0-ab8cad09f41e" />
+<img width="458" height="614" alt="Scherm­afbeelding 2026-03-08 om 14 20 41" src="https://github.com/user-attachments/assets/12ea9921-781e-43e3-aae9-a03afb2a377f" />
+
+
 ### Meer classes gebruiken
 Uit de feedback van week 4 kwam naar voren dat beter meer classes kunnen gebruiken van nth-of-type. Dit komt voornamelijk omdat we dynamische pagina's maken en de volgorde dus kan veranderen, dan gaat de css op de verkeerde section of element zitten. 
 
