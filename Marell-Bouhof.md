@@ -31,3 +31,8 @@ Samen hebben we bedacht wat voor schermen er nodig zijn. Ik heb deze samen met J
 Uit de feedback van week 3 gaf Ivo aan dat heb misschien handig is om een sitemap te maken. Dit hebben we ook gemaakt, vooral omdat dit handig  is om te begrijpen hoe de routes gaan werken in de code. Dit maakt het visueel overzichtelijk voor ons allemaal. 
 
 
+# Week 5
+
+Maandag - zoekbalk gemaakt en proberen main te fetchen 
+
+
