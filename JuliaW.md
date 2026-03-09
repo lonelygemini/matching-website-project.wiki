@@ -14,5 +14,6 @@ De lege cluster was gemaakt door Marell en zij heeft de .env gestuurd met de dat
 Eerst had ik de import route gemaakt zodat we de data voor de jobs krijgen in onze database. Ik kreeg daarna wel veel errors, niet van fouten, maar omdat ik toegang moest vragen om de user-agent toe te voegen en de user-ip om te weten of de gebruiker geen scammer is.
 
 Je import opties kan worden customized worden door de parameter values in te vullen in const url=
-<img width="864" height="858" alt="image" src="https://github.com/user-attachments/assets/abe69160-f48d-4d45-af3a-648f7ff93789" />
+<img width="526" height="526" alt="image" src="https://github.com/user-attachments/assets/29b615f1-0200-4f48-a798-c743a84047dd" />
+
 
