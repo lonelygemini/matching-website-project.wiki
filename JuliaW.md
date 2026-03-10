@@ -1,5 +1,12 @@
 Dit is mijn persoonlijke wikipagina. Hier vertel ik over wat ik heb gedaan in dit project en de proces hiervan.
 
+# GitHub
+Als eerst had ik deze GitHub gemaakt, genaamd matching-website-project. Meteen ging ik dan Julia Poort, Marèll Bouhof en Luna Verduijn uitnodigen zodat we kunnen samenwerken in GitHub. Omdat ik de admin van de repository ben en alleen admin rechten kan geven als ik een organisation binnen de Github maakt, moet ik op letten als er iets nodig is met de settings.
+
+<img width="1739" height="913" alt="image" src="https://github.com/user-attachments/assets/d48d5e67-c42c-490e-b0c6-42e72231dbe7" />
+
+Er was overleg of we een organisation maken, maar uiteindelijk vonden we dat het niet nodig was.
+
 # API Careerjet
 Voor JobConnect hebben we data nodig voor vacatures nodig om in de database te zetten in MongoDB. In https://www.careerjet.com/partners/api/ geeft het aan hoe de API in de project moet.
 
@@ -9,11 +16,15 @@ Om eerst de API binnen onze code te krijgen, moeten we via CareerJet een Publish
 https://lonelygemini.github.io/matching-website-project/ werkt niet, en is niet een legaal website ervoor. Dus heb ik naar Render.com gegaan en daar de github website ge-upload naar jobconnect-5cvv.onrender.com, ik kreeg daarna de API-key.
 
 ## Overzicht
-De lege cluster was gemaakt door Marell en zij heeft de .env gestuurd met de database inloggegevens zodat de groep binnen de database kan komen. In de .env file voeg ik de API-key toe zodat ik binnen CareerJet te komen. Daarna ga we naar de server.js en doen we de MongoDB setup met deze code:
+De lege cluster was gemaakt door Marell en zij heeft de .env gestuurd met de database inloggegevens zodat de groep binnen de database kan komen. In de .env file voeg ik de API-key toe zodat ik binnen CareerJet te komen. Daarna ga we naar de server.js en doen we de MongoDB setup met deze code.
 
 Eerst had ik de import route gemaakt zodat we de data voor de jobs krijgen in onze database. Ik kreeg daarna wel veel errors, niet van fouten, maar omdat ik toegang moest vragen om de user-agent toe te voegen en de user-ip om te weten of de gebruiker geen scammer is.
+
+<img width="873" height="296" alt="image" src="https://github.com/user-attachments/assets/3cc4df92-3864-44cf-8409-efff1791d9f9" />
+
 
 Je import opties kan worden customized worden door de parameter values in te vullen in const url=
 <img width="526" height="526" alt="image" src="https://github.com/user-attachments/assets/29b615f1-0200-4f48-a798-c743a84047dd" />
 
-
+Daarna heb ik een aparte pagina gemaakt waar je wanneer je erop komt dat het automatisch random data op pakt van CareerJet.
+<img width="999" height="692" alt="image" src="https://github.com/user-attachments/assets/1016509c-d34f-4502-8890-8e03d45bdd7c" />
