@@ -35,4 +35,6 @@ Uit de feedback van week 3 gaf Ivo aan dat heb misschien handig is om een sitema
 
 Maandag - zoekbalk gemaakt en proberen main te fetchen 
 
+Dinsdag - Mergen leren, database los toevoegen, css problemen 
+
 
