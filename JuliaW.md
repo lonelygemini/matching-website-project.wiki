@@ -5,7 +5,7 @@ Als eerst had ik deze GitHub gemaakt, genaamd matching-website-project. Meteen g
 
 <img width="1739" height="913" alt="image" src="https://github.com/user-attachments/assets/d48d5e67-c42c-490e-b0c6-42e72231dbe7" />
 
-Er was overleg of we een organisation maken, maar uiteindelijk vonden we dat het niet nodig was.
+Er was overleg of we een organisation maken, maar uiteindelijk vonden we dat het niet nodig was. We hebben alvast aparte branches gemaakt voor ons 4 en een ruleset bij 'Require a pull request before merging'
 
 # API Careerjet
 Voor JobConnect hebben we data nodig voor vacatures nodig om in de database te zetten in MongoDB. In https://www.careerjet.com/partners/api/ geeft het aan hoe de API in de project moet.
