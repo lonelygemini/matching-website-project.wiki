@@ -71,6 +71,8 @@ Tijdens dat ik de partial van kaartjes in het overzicht & detail wou doen kwam i
 **Overzicht pagina tot nu toe**
 
 <img width="1299" height="573" alt="Scherm­afbeelding 2026-03-12 om 14 05 55" src="https://github.com/user-attachments/assets/d1aa4c5b-933c-4008-939a-9f6d9440f4c7" />
+<img width="1387" height="682" alt="Scherm­afbeelding 2026-03-12 om 14 31 56" src="https://github.com/user-attachments/assets/95a5aa64-9584-4e1d-96bf-b051ab9537b0" />
+
 
 
 **Code van overzicht**
