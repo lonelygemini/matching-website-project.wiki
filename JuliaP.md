@@ -25,3 +25,5 @@ css styling:
 <img width="1470" height="956" alt="index css1" src="https://github.com/user-attachments/assets/2a98fe00-9919-4976-84e7-bdafd83d4eb4" />
 <img width="1470" height="956" alt="index css2" src="https://github.com/user-attachments/assets/fa3b3469-886d-426f-bf15-01969d90c500" />
 
+
+
