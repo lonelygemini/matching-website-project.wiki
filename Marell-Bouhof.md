@@ -34,11 +34,22 @@ Uit de feedback van week 3 gaf Ivo aan dat heb misschien handig is om een sitema
 # Week 5
 
 ## Overzicht pagina
-Maandag ben ik begonnen met het overzicht pagina. Ik heb besloten eerst de de database op te halen in de juiste esj en dan pas de styling te doen. Ik begon aan de zoekbalk. Ik wist alleen niet hoe je een uitklap 
+Maandag ben ik begonnen met het overzicht pagina. Ik heb besloten eerst de de database op te halen in de juiste esj en dan pas de styling te doen. Ik begon aan de zoekbalk. Ik wist alleen niet hoe je een uitklapmenu werkte, uiteindelijk op aanraden van ChatGPT heb ik een if search gemaakt in plaats van alleen search. Hierdoor komt alleen de resultaten te zien wanneer je gezocht hebt. Dit heb ik in css opgemaakt als een uitklapmenu. 
 
 
-Maandag - zoekbalk gemaakt en proberen main te fetchen 
+## Github & foutcode
 
-Dinsdag - Mergen leren, database los toevoegen, css problemen 
+Vervolgens had ik code van Luna nodig om verder te werken. Echter begon hier de drama. De main fetchen werkte niet, waardoor Ivo moest uitleggen hoe dit op een logische manier moet. Maandag heb ik ervoor kunnen zorgen dat ik een pull request heb gestuurd die geaccepteerd is. De volgende dag wou ik samen met Julia onze code delen. Zij had een merge conflict, maar had haar eigen code doorgevoerd. 
 
+Zo kwamen er achter dat we 2 losse database hebben en ze dus niet kunnen aanroepen in de client.connect, maar in elke route waar we de database in nodig hebben. Vervolgens is het ook belangrijk dat we bij elke ejs een eigen class gebruiken voor de css. Julia had haar form geen class gegeven waardoor mijn form er helemaal anders uitzag.  
+
+Hierna wouden we allemaal los een pull request maken en dit mergen aan de main. Hier kwamen nog veel meer problemen. Zo veel dat ik het eigelijk niet meer weet, dit is het een beetje op een rij:
+* pull request van main naar branch ipv andersom
+* merge conflict niet goed oplossen
+* Geen pull request via github doen
+* etc
+
+
+## Detail
+Toen Luna de kaartjes zo goed als af had ben ik begonnen aan de detail pagina. 
 
