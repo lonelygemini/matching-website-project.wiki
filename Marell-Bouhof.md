@@ -33,6 +33,10 @@ Uit de feedback van week 3 gaf Ivo aan dat heb misschien handig is om een sitema
 
 # Week 5
 
+## Overzicht pagina
+Maandag ben ik begonnen met het overzicht pagina. Ik heb besloten eerst de de database op te halen in de juiste esj en dan pas de styling te doen. Ik begon aan de zoekbalk. Ik wist alleen niet hoe je een uitklap 
+
+
 Maandag - zoekbalk gemaakt en proberen main te fetchen 
 
 Dinsdag - Mergen leren, database los toevoegen, css problemen 
