@@ -58,19 +58,23 @@ Ik ben er wel bewust van geworden dat ik classes nou eenmaal nodig heb voor de s
 Tijdens dat ik de partial van kaartjes in het overzicht & detail wou doen kwam ik erachter dat we de partials niet moeten indelen als html, maar gewoon als section, maar het is wel belangrijk dat de link naar css erin blijft. Hier liep ik wat langer of vast. 
 
 **Detail pagina**
+
 <img width="1350" height="708" alt="Scherm­afbeelding 2026-03-12 om 13 32 35" src="https://github.com/user-attachments/assets/48c7a0b5-e796-462c-959e-ce50b3dc62b0" />
 
 **Code van detail**
+
 <img width="730" height="655" alt="Scherm­afbeelding 2026-03-12 om 13 30 02" src="https://github.com/user-attachments/assets/8158758d-2e74-4755-b202-9ac88e039299" />
 <img width="499" height="417" alt="Scherm­afbeelding 2026-03-12 om 13 29 40" src="https://github.com/user-attachments/assets/ac0f5c3f-a8f1-4ea0-86c7-9c0e732fb8c8" />
 <img width="482" height="642" alt="Scherm­afbeelding 2026-03-12 om 14 00 56" src="https://github.com/user-attachments/assets/8b288735-68a1-4170-8f06-6b879ebecaa0" />
 
 
 **Overzicht pagina tot nu toe**
+
 <img width="1299" height="573" alt="Scherm­afbeelding 2026-03-12 om 14 05 55" src="https://github.com/user-attachments/assets/d1aa4c5b-933c-4008-939a-9f6d9440f4c7" />
 
 
 **Code van overzicht**
+
 <img width="636" height="656" alt="Scherm­afbeelding 2026-03-12 om 13 29 06" src="https://github.com/user-attachments/assets/f3236d38-b802-490c-940d-432656301732" />
 <img width="730" height="655" alt="Scherm­afbeelding 2026-03-12 om 13 30 02" src="https://github.com/user-attachments/assets/be1cd6db-7803-4947-b245-e83f1c2ef6e4" />
 <img width="486" height="508" alt="Scherm­afbeelding 2026-03-12 om 13 29 23" src="https://github.com/user-attachments/assets/4bd0fbbe-fc56-4f85-8eba-e9eb7c5c69cb" />
