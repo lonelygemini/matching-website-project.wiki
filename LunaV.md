@@ -1,16 +1,15 @@
-Persoonlijk logboek – week 4
+In week 4 zijn we begonnen met het maken van onze website. Eerst hebben we een ontwerp gemaakt in Figma. Zo kregen we een goed idee van hoe de website eruit moet zien. Daarna hebben we de taken verdeeld.
 
-In week 4 zijn we begonnen met het ontwikkelen van onze website. We zijn gestart met het maken van een schermontwerp in Figma. Dit gaf ons een duidelijk beeld van hoe de website eruit moest komen te zien. Daarna hebben we de verschillende onderdelen verdeeld binnen de groep.
+Mijn taak was het maken van de filterpagina. Ik begon met het maken van de jobcards. Dit vond ik eerst lastig, omdat ik niet wist waar ik moest beginnen. Na wat zoeken kwam ik erachter dat ik een forEach-loop moest gebruiken om de jobcards te maken.
 
-Mijn taak werd het implementeren van de filterfunctionaliteit. Ik begon met het maken van de jobcards. In het begin vond ik het lastig om te starten, omdat ik niet goed wist waar ik moest beginnen. Na wat uitzoekwerk kwam ik erachter dat ik een forEach-loop moest gebruiken om de jobcards dynamisch te genereren.
+Daarna moest ik data ophalen uit MongoDB. Dit was ook best moeilijk en het duurde even voordat het werkte. Uiteindelijk is het wel gelukt. Toen kon ik de jobcards goed laten zien.
 
-<img width="758" height="482" alt="Scherm­afbeelding 2026-03-17 om 12 23 12" src="https://github.com/user-attachments/assets/4d984f30-cf89-48c8-8189-70b17760f490" />
+<img width="758" height="482" alt="Scherm­afbeelding 2026-03-17 om 12 23 12" src="https://github.com/user-attachments/assets/5d0a7910-1bdd-447c-a006-d3f85c733ff8" />
 
-Vervolgens liep ik tegen een nieuw probleem aan: het ophalen van data uit MongoDB. Het kostte wat tijd en moeite om dit werkend te krijgen, maar uiteindelijk is het gelukt. Toen de data eenmaal goed werd opgehaald, kon ik verder met het weergeven van de jobcards.
+Het stijlen van de jobcards ging gelukkig makkelijk. Dat ging snel en zonder problemen.
+
+<img width="515" height="424" alt="Scherm­afbeelding 2026-03-17 om 12 25 05" src="https://github.com/user-attachments/assets/437c238b-025a-46da-8a84-f3d5837540d9" />
 
 
-Het stijlen van de jobcards verliep gelukkig soepel. Dit ging zonder grote problemen en gaf snel een mooi resultaat.
+We hadden ook wat problemen met GitHub. We hadden per ongeluk meerdere databases gemaakt, waardoor de website crashte. Ook ging het sturen van een pull request naar de main branch eerst niet goed. Gelukkig hebben we dit later opgelost.
 
-Binnen de groep hadden we wel wat technische problemen met GitHub. We kwamen erachter dat we per ongeluk meerdere databases hadden aangemaakt, wat ervoor zorgde dat de applicatie crashte. Daarnaast hadden we in het begin moeite met het maken van een pull request naar de main branch. Inmiddels hebben we deze problemen opgelost en werkt alles weer naar behoren.
-
-Al met al was het een leerzame week waarin ik veel heb geleerd over het werken met data en het opbouwen van dynamische onderdelen binnen een website.
