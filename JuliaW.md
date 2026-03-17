@@ -3,7 +3,7 @@ Dit is mijn persoonlijke wikipagina. Hier vertel ik over wat ik heb gedaan in di
 # GitHub
 Als eerst had ik deze GitHub gemaakt, genaamd matching-website-project. Meteen ging ik dan Julia Poort, Marèll Bouhof en Luna Verduijn uitnodigen zodat we kunnen samenwerken in GitHub. Omdat ik de admin van de repository ben en alleen admin rechten kan geven als ik een organisation binnen de Github maakt, moet ik op letten als er iets nodig is met de settings.
 
-<img width="1739" height="800" alt="image" src="https://github.com/user-attachments/assets/d48d5e67-c42c-490e-b0c6-42e72231dbe7" />
+<img width="1739" height="700" alt="image" src="https://github.com/user-attachments/assets/d48d5e67-c42c-490e-b0c6-42e72231dbe7" />
 
 Er was overleg of we een organisation maken, maar uiteindelijk vonden we dat het niet nodig was. We hebben alvast aparte branches gemaakt voor ons 4 en een ruleset bij 'Require a pull request before merging'
 
