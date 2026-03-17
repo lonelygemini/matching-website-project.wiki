@@ -85,4 +85,8 @@ Tijdens dat ik de partial van kaartjes in het overzicht & detail wou doen kwam i
 
 
 
+# Week 6
+Maandag: license toevoegen, readme toegevoegd, styling overzicht pagina, ESling toegevoegd
+
+
 
