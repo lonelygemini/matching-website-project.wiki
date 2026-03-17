@@ -36,7 +36,7 @@ We hebben eerst de stylesheet gemaakt, een simpel, minimalistische website met e
 Het logo is ontwikkeld op basis van de huisstijl. Deze is later bepaald, omdat we in het begin nog geen duidelijke naam voor onze brand hadden.
 
 Het logo bestaat uit een simpel tekstlogo gecombineerd met een icoon van twee schuddende handen. Dit symbool staat voor het kennismaken tijdens een sollicitatiegesprek en benadrukt het doel van het platform: het vinden van een vacature en het leggen van nieuwe connecties.
-<img width="3750" height="896" alt="default-logo" src="https://github.com/user-attachments/assets/a8556890-92c9-4337-8bd7-0754634ee7c5" />
+<img width="3750" height="700" alt="default-logo" src="https://github.com/user-attachments/assets/a8556890-92c9-4337-8bd7-0754634ee7c5" />
 
 Daarnaast zijn er twee variaties van het logo gemaakt: één met alleen het icoon en één met alleen de tekst. Deze varianten kunnen flexibel worden ingezet, afhankelijk van de context.
 <img width="1017" height="896" alt="icon-only-logo" src="https://github.com/user-attachments/assets/de4a8a89-9339-476a-83c2-523ebd3d8634" />
