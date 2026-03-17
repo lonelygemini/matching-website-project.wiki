@@ -44,7 +44,7 @@ Daarnaast zijn er twee variaties van het logo gemaakt: één met alleen het icoo
 
 ## Favorieten Pagina
 Mijn taken is om aan de pagina te maken voor de favorieten en dat all het informatie in de database wordt opgeslagen. Via de wireframes en stylesheet, heb ik de pagina gemaakt.
-<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/d3fe480f-c3f4-4a21-a477-f7283a0c32f6" />
-<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/322f2547-44b1-4fb1-baa3-79ee54307d4f" />
+<img width="1280" height="700" alt="image" src="https://github.com/user-attachments/assets/d3fe480f-c3f4-4a21-a477-f7283a0c32f6" />
+<img width="1280" height="700" alt="image" src="https://github.com/user-attachments/assets/322f2547-44b1-4fb1-baa3-79ee54307d4f" />
 
 
