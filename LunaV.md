@@ -2,7 +2,7 @@ In week 4 zijn we begonnen met het maken van onze website. Eerst hebben we een o
 
 Mijn taak was het maken van de filterpagina. Ik begon met het maken van de jobcards. Dit vond ik eerst lastig, omdat ik niet wist waar ik moest beginnen. Na wat zoeken kwam ik erachter dat ik een forEach-loop moest gebruiken om de jobcards te maken.
 
-Daarna moest ik data ophalen uit MongoDB. Dit was ook best moeilijk en het duurde even voordat het werkte. Uiteindelijk is het wel gelukt. Toen kon ik de jobcards goed laten zien.
+Daarna moest ik data ophalen uit MongoDB. Dit was ook best moeilijk en het duurde even voordat het werkte. Ik moest namelijk werken met deze tekens "<%=" om data op te halen uit Mongo. Uiteindelijk is het wel gelukt. Toen kon ik de jobcards goed laten zien.
 
 <img width="561" height="521" alt="Scherm­afbeelding 2026-03-17 om 12 28 00" src="https://github.com/user-attachments/assets/35905c22-7dd6-4ab3-872c-a28bf3355774" />
 
