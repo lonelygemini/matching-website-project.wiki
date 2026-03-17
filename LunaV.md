@@ -4,7 +4,8 @@ Mijn taak was het maken van de filterpagina. Ik begon met het maken van de jobca
 
 Daarna moest ik data ophalen uit MongoDB. Dit was ook best moeilijk en het duurde even voordat het werkte. Uiteindelijk is het wel gelukt. Toen kon ik de jobcards goed laten zien.
 
-<img width="758" height="482" alt="Scherm­afbeelding 2026-03-17 om 12 23 12" src="https://github.com/user-attachments/assets/5d0a7910-1bdd-447c-a006-d3f85c733ff8" />
+<img width="561" height="521" alt="Scherm­afbeelding 2026-03-17 om 12 28 00" src="https://github.com/user-attachments/assets/35905c22-7dd6-4ab3-872c-a28bf3355774" />
+
 
 Het stijlen van de jobcards ging gelukkig makkelijk. Dat ging snel en zonder problemen.
 
