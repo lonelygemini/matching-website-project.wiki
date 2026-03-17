@@ -88,5 +88,15 @@ Tijdens dat ik de partial van kaartjes in het overzicht & detail wou doen kwam i
 # Week 6
 Maandag: license toevoegen, readme toegevoegd, styling overzicht pagina, ESling toegevoegd
 
+Uit de feedback van Ivo in week 5 kwam naar voren dat we nog geen license hebben toegevoegd en de Readme nog moeten aanvullen. Dit heb ik maandag allemaal toegevoegd. Ik heb onderzoek gedaan naar andere Readme's wat er meestal in staat. Hieruit heb ik een lijstje gemaakt wat ik ga schrijven. De demo en to-do lijst kan pas aan het einde van het project toegevoegd worden. Ik heb alles zo veel goed mogelijk uitgelegd voor andere developers. In de 2de les van de dag heeft Ivo nog uitgelegd wat in de Readme moest komen, hierdoor heb ik nog een aantal dingen toegevoegd zoals Contributing,  Code of Conduct en license.
+
+Bron voor readme: https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/
+De license heb ik toegevoegd door eentje te zoeken bij https://choosealicense.com/
+
+Wij hebben besloten voor de MIT license te gaan, aangezien onze Github open is en iedereen pull request zou kunnen doen.  
+
+
+
+Dinsdag : populair searches naar filter app
 
 
