@@ -39,8 +39,8 @@ Het logo bestaat uit een simpel tekstlogo gecombineerd met een icoon van twee sc
 <img width="3750" height="200" alt="default-logo" src="https://github.com/user-attachments/assets/a8556890-92c9-4337-8bd7-0754634ee7c5" />
 
 Daarnaast zijn er twee variaties van het logo gemaakt: één met alleen het icoon en één met alleen de tekst. Deze varianten kunnen flexibel worden ingezet, afhankelijk van de context.
-<img width="1017" height="896" alt="icon-only-logo" src="https://github.com/user-attachments/assets/de4a8a89-9339-476a-83c2-523ebd3d8634" />
-<img width="2725" height="896" alt="text-only-logo" src="https://github.com/user-attachments/assets/67b919d4-157d-47ce-9fa7-a48d8065f083" />
+<img width="1017" height="800" alt="icon-only-logo" src="https://github.com/user-attachments/assets/de4a8a89-9339-476a-83c2-523ebd3d8634" />
+<img width="2725" height="300" alt="text-only-logo" src="https://github.com/user-attachments/assets/67b919d4-157d-47ce-9fa7-a48d8065f083" />
 
 ## Favorieten Pagina
 Mijn taken is om aan de pagina te maken voor de favorieten en dat all het informatie in de database wordt opgeslagen. Via de wireframes en stylesheet, heb ik de pagina gemaakt.
