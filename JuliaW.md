@@ -28,3 +28,23 @@ Je import opties kan worden customized worden door de parameter values in te vul
 
 Daarna heb ik een aparte pagina gemaakt waar je wanneer je erop komt dat het automatisch random data op pakt van CareerJet.
 <img width="999" height="692" alt="image" src="https://github.com/user-attachments/assets/1016509c-d34f-4502-8890-8e03d45bdd7c" />
+
+# Van Design naar Code
+We hebben eerst de stylesheet gemaakt, een simpel, minimalistische website met een proffesionele sfeer. Met dit huisstijl hebben we de kleuren in var() gezet zodat we dezelfde kleuren gebruiken en het gemakkelijker maakt om het later in dark mode te zetten.
+
+## Logo
+Het logo is ontwikkeld op basis van de huisstijl. Deze is later bepaald, omdat we in het begin nog geen duidelijke naam voor onze brand hadden.
+
+Het logo bestaat uit een simpel tekstlogo gecombineerd met een icoon van twee schuddende handen. Dit symbool staat voor het kennismaken tijdens een sollicitatiegesprek en benadrukt het doel van het platform: het vinden van een vacature en het leggen van nieuwe connecties.
+<img width="3750" height="896" alt="default-logo" src="https://github.com/user-attachments/assets/a8556890-92c9-4337-8bd7-0754634ee7c5" />
+
+Daarnaast zijn er twee variaties van het logo gemaakt: één met alleen het icoon en één met alleen de tekst. Deze varianten kunnen flexibel worden ingezet, afhankelijk van de context.
+<img width="1017" height="896" alt="icon-only-logo" src="https://github.com/user-attachments/assets/be3eee60-1e8c-4663-a5dd-7ac15f776e54" />
+<img width="2725" height="896" alt="text-only-logo" src="https://github.com/user-attachments/assets/67b919d4-157d-47ce-9fa7-a48d8065f083" />
+
+## Favorieten Pagina
+Mijn taken is om aan de pagina te maken voor de favorieten en dat all het informatie in de database wordt opgeslagen. Via de wireframes en stylesheet, heb ik de pagina gemaakt.
+<img width="1280" height="832" alt="image" src="https://github.com/user-attachments/assets/d3fe480f-c3f4-4a21-a477-f7283a0c32f6" />
+<img width="1280" height="832" alt="image" src="https://github.com/user-attachments/assets/322f2547-44b1-4fb1-baa3-79ee54307d4f" />
+
+
