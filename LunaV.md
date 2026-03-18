@@ -1,3 +1,6 @@
+# Week 4
+***
+
 In week 4 zijn we begonnen met het maken van onze website. Eerst hebben we een ontwerp gemaakt in Figma. Zo kregen we een goed idee van hoe de website eruit moet zien. Daarna hebben we de taken verdeeld.
 
 Mijn taak was het maken van de filterpagina. Ik begon met het maken van de jobcards. Dit vond ik eerst lastig, omdat ik niet wist waar ik moest beginnen. Na wat zoeken kwam ik erachter dat ik een forEach-loop moest gebruiken om de jobcards te maken.
