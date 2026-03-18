@@ -14,10 +14,20 @@ Het stijlen van de jobcards ging gelukkig een stuk makkelijk. Dat ging snel en z
 <img width="515" height="424" alt="Scherm­afbeelding 2026-03-17 om 12 25 05" src="https://github.com/user-attachments/assets/437c238b-025a-46da-8a84-f3d5837540d9" />
 
 
-We hadden ook wat problemen met GitHub. Eigenlijk heel wat problemen. We hebben de main op slot gezet omdat daar perongeluk in werd gewerkt. Ook het sturen van pull request verliep eerst niet soepel. 
+We hadden ook behoorlijk wat problemen met GitHub. De main branch hebben we op een gegeven moment op slot gezet, omdat daar per ongeluk in werd gewerkt. Ook het sturen van pull requests verliep bij mij in het begin niet soepel; ik had eigenlijk geen idee wat ik aan het doen was. Inmiddels heb ik zo vaak een pull request gedaan dat ik het nu wel begrijp.
+
+Vervolgens had Marell mijn template van de job cards nodig om verder te kunnen werken, maar het fetchen van de main branch werkte niet. Uiteindelijk heeft Ivo geholpen om dit op te lossen. Hij heeft ook uitgelegd hoe je via GitHub veel makkelijker een pull request kunt sturen in plaats van alleen via Visual Studio Code, waardoor het nu een stuk soepeler gaat.
+
+Toen dacht ik dat de problemen met GitHub voorbij waren, maar ineens lukte het niet meer om een pull request te doen. Blijkbaar moet je eerst alle conflicten oplossen voordat je kunt pullen. Ook moet je een pull request van de main branch naar je eigen branch doen, in plaats van andersom. 
 
 # Week 5
 ***
 
-De Jobcards zijn af en nu was het de bedoeling dat Marell ze kon gebruiken voor de detail en overzicht pagina. 
+In week 5 ben ik begonnen het met maken van de footer, even een pauze van de back-end. Dat ging goed aangezien ik niet lang geleden voor het vak frontend development ook een footer moest maken.
+
+<img width="683" height="508" alt="Scherm­afbeelding 2026-03-19 om 00 41 21" src="https://github.com/user-attachments/assets/0b595d01-a6a9-4bde-afa9-51a72b0a70e7" />
+
+<img width="1479" height="505" alt="Scherm­afbeelding 2026-03-19 om 00 42 09" src="https://github.com/user-attachments/assets/563d59ac-22c3-446b-b7b1-6691ef4fcb49" />
+
+
 
