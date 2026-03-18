@@ -23,11 +23,22 @@ Toen dacht ik dat de problemen met GitHub voorbij waren, maar ineens lukte het n
 # Week 5
 ***
 
-In week 5 ben ik begonnen het met maken van de footer, even een pauze van de back-end. Dat ging goed aangezien ik niet lang geleden voor het vak frontend development ook een footer moest maken.
+In week 5 ben ik begonnen het met maken van de footer, even een pauze van de back-end. Dat ging goed aangezien ik niet lang geleden voor het vak FrontEnd Development ook een footer moest maken.
 
 <img width="683" height="508" alt="Scherm­afbeelding 2026-03-19 om 00 41 21" src="https://github.com/user-attachments/assets/0b595d01-a6a9-4bde-afa9-51a72b0a70e7" />
 
 <img width="1479" height="505" alt="Scherm­afbeelding 2026-03-19 om 00 42 09" src="https://github.com/user-attachments/assets/563d59ac-22c3-446b-b7b1-6691ef4fcb49" />
+
+Wat ik wel heel vervelend is dat als ik mijn code stuur naar de main en ik een nieuwe branch aanmaak dat dan de hele styling niet meer klopt. Andere kleur button of kleine letters. Hier erger ik mij heel erg aan. Maar goed voor nu laat ik voor wat het is. Ik wil eerst zorgen dat mijn pagina"s zo goed als af zijn.
+
+Nu ben ik bezig met het maken van de filterpagina. Dit is voor mij nu de grootste obstakel. Ik heb ontzettend veel moeite gehad met het filteren naar de database. Het internet, de slides van teams en Marell hebben mij hierbij geholpen. Ik moest weer het "for each" element gebruiken omdat het natuurlijk per jobcard gaat. "<% if (jobs && jobs.length> 0) { %>" Dit moest ik dus ook gebruiken en eigenlijk wat het zegt is: "Als er data is, laat het zien.".
+
+<img width="704" height="237" alt="Scherm­afbeelding 2026-03-19 om 00 46 56" src="https://github.com/user-attachments/assets/c352f196-9618-4743-a1f4-c074d85ef4ed" />
+
+Om het volledig te laten werken moest ik ook code schrijven in mijn server.js
+
+<img width="542" height="555" alt="Scherm­afbeelding 2026-03-19 om 00 52 11" src="https://github.com/user-attachments/assets/5df636f2-c710-4410-8774-ef1389c9cb3c" />
+
 
 
 
