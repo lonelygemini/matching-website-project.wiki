@@ -14,7 +14,7 @@ Het stijlen van de jobcards ging gelukkig een stuk makkelijk. Dat ging snel en z
 <img width="515" height="424" alt="Scherm­afbeelding 2026-03-17 om 12 25 05" src="https://github.com/user-attachments/assets/437c238b-025a-46da-8a84-f3d5837540d9" />
 
 
-We hadden ook wat problemen met GitHub. We hadden per ongeluk meerdere databases gemaakt, waardoor de website crashte. Ook ging het sturen van een pull request naar de main branch eerst niet goed. Gelukkig hebben we dit later opgelost met behulp van Ivo en Sonja.
+We hadden ook wat problemen met GitHub. Eigenlijk heel wat problemen. We hebben de main op slot gezet omdat daar perongeluk in werd gewerkt. Ook het sturen van pull request verliep eerst niet soepel. 
 
 # Week 5
 ***
