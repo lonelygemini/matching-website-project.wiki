@@ -29,15 +29,22 @@ In week 5 ben ik begonnen het met maken van de footer, even een pauze van de bac
 
 <img width="1479" height="505" alt="Scherm­afbeelding 2026-03-19 om 00 42 09" src="https://github.com/user-attachments/assets/563d59ac-22c3-446b-b7b1-6691ef4fcb49" />
 
-Wat ik wel heel vervelend is dat als ik mijn code stuur naar de main en ik een nieuwe branch aanmaak dat dan de hele styling niet meer klopt. Andere kleur button of kleine letters. Hier erger ik mij heel erg aan. Maar goed voor nu laat ik voor wat het is. Ik wil eerst zorgen dat mijn pagina"s zo goed als af zijn.
+Wat ik wel heel vervelend vind, is dat wanneer ik mijn code naar de main stuur en daarna een nieuwe branch aanmaak, de styling ineens niet meer klopt. Denk aan andere buttonkleuren of kleinere letters. Hier erger ik mij best aan. Voor nu laat ik het even voor wat het is, omdat ik eerst wil zorgen dat mijn pagina’s zo goed als af zijn.
 
-Nu ben ik bezig met het maken van de filterpagina. Dit is voor mij nu de grootste obstakel. Ik heb ontzettend veel moeite gehad met het filteren naar de database. Het internet, de slides van teams en Marell hebben mij hierbij geholpen. Ik moest weer het "for each" element gebruiken omdat het natuurlijk per jobcard gaat. "<% if (jobs && jobs.length> 0) { %>" Dit moest ik dus ook gebruiken en eigenlijk wat het zegt is: "Als er data is, laat het zien.".
+Op dit moment ben ik bezig met het maken van de filterpagina, en dat is voor mij het grootste obstakel. Ik heb veel moeite gehad met het filteren richting de database. Het internet, de slides van Teams en Marell hebben mij hierbij geholpen. Ik moest opnieuw het “forEach”-element gebruiken, omdat het per jobcard gaat.
+
+Ook moest ik deze regel gebruiken: "<% if (jobs && jobs.length > 0) { %>". Dit betekent eigenlijk: “Als er data is, laat het zien.”
 
 <img width="704" height="237" alt="Scherm­afbeelding 2026-03-19 om 00 46 56" src="https://github.com/user-attachments/assets/c352f196-9618-4743-a1f4-c074d85ef4ed" />
 
 Om het volledig te laten werken moest ik ook code schrijven in mijn server.js
 
 <img width="542" height="555" alt="Scherm­afbeelding 2026-03-19 om 00 52 11" src="https://github.com/user-attachments/assets/5df636f2-c710-4410-8774-ef1389c9cb3c" />
+
+Nu de HTML en de verbinding met de database af zijn, ben ik verder gegaan met de styling. Ik dacht dat het vanaf hier soepeler zou verlopen, maar dat valt tegen. Ik krijg mijn filterbalk niet goed gepositioneerd en voor de jobcards wil ik grid gebruiken, maar de kaarten worden nu drie keer verdubbeld.
+
+<img width="1468" height="807" alt="Scherm­afbeelding 2026-03-19 om 00 56 47" src="https://github.com/user-attachments/assets/38afa875-5e4e-4439-8f32-25a9445256b1" />
+
 
 
 
