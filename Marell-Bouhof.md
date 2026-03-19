@@ -98,5 +98,5 @@ Wij hebben besloten voor de MIT license te gaan, aangezien onze Github open is e
 
 
 Dinsdag : populair searches naar filter app
-
+Donderdag: Header responsive, merge conflict met Julia W van de a, 
 
