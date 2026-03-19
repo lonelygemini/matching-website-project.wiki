@@ -47,7 +47,8 @@ Mijn taken is om aan de pagina te maken voor de favorieten en dat all het inform
 <img width="1280" height="700" alt="image" src="https://github.com/user-attachments/assets/d3fe480f-c3f4-4a21-a477-f7283a0c32f6" />
 <img width="1280" height="700" alt="image" src="https://github.com/user-attachments/assets/322f2547-44b1-4fb1-baa3-79ee54307d4f" />
 
-Eerst heb ik een nieuw .ejs file gemaakt voor de favorieten pagina. Daar heb ik de basis code geschreven wat er in de code moet. Voor de styles.css heb ik het in verschillende divs en/of classes gezet zodat het ook op de wireframe eruit ziet.
+Eerst heb ik een nieuw .ejs file gemaakt voor de favorieten pagina. Daar heb ik de basis code geschreven wat er in de code moet. Voor de styles.css heb ik het in verschillende divs en/of classes gezet zodat het ook op de wireframe eruit ziet. De data is nog niet geplaatst in de pagina, want ik wachtte eerst op de template van de job card op de overzichtspagina.
 <img width="967" height="790" alt="image" src="https://github.com/user-attachments/assets/70c4ff78-096b-4c49-960d-3068ecdd48eb" />
+
 
 
