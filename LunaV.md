@@ -37,7 +37,8 @@ Ook moest ik deze regel gebruiken: "<% if (jobs && jobs.length > 0) { %>". Dit b
 
 <img width="704" height="237" alt="Scherm­afbeelding 2026-03-19 om 00 46 56" src="https://github.com/user-attachments/assets/c352f196-9618-4743-a1f4-c074d85ef4ed" />
 
-Om het volledig te laten werken moest ik ook code schrijven in mijn server.js
+Om het volledig te laten werken moest ik ook code schrijven in mijn server.js. Deze code heb ik gevonden op het internet en aangepast in mijn eigen code. Eerst werkte het niet maar dat kwam omdat ik dit stukje miste in mijn code: "const db = client.db(process.env.DB_NAME);
+const collection = db.collection(process.env.DB_COLLECTION);". Ik moest de code nog verbinden met de database om het te laten werken.
 
 <img width="542" height="555" alt="Scherm­afbeelding 2026-03-19 om 00 52 11" src="https://github.com/user-attachments/assets/5df636f2-c710-4410-8774-ef1389c9cb3c" />
 
