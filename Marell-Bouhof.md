@@ -77,26 +77,51 @@ Tijdens dat ik de partial van kaartjes in het overzicht & detail wou doen kwam i
 
 **Code van overzicht**
 
-<img width="636" height="656" alt="Scherm­afbeelding 2026-03-12 om 13 29 06" src="https://github.com/user-attachments/assets/f3236d38-b802-490c-940d-432656301732" />
-<img width="730" height="655" alt="Scherm­afbeelding 2026-03-12 om 13 30 02" src="https://github.com/user-attachments/assets/be1cd6db-7803-4947-b245-e83f1c2ef6e4" />
-<img width="486" height="508" alt="Scherm­afbeelding 2026-03-12 om 13 29 23" src="https://github.com/user-attachments/assets/4bd0fbbe-fc56-4f85-8eba-e9eb7c5c69cb" />
-<img width="456" height="671" alt="Scherm­afbeelding 2026-03-12 om 14 00 42" src="https://github.com/user-attachments/assets/42f9a2d8-17c5-4d63-983b-bbe71864b826" />
-<img width="429" height="515" alt="Scherm­afbeelding 2026-03-12 om 14 00 50" src="https://github.com/user-attachments/assets/d5c253ce-72ef-4430-87eb-b3bf9c2061cb" />
+<img width="636" height="656" alt="" src="https://github.com/user-attachments/assets/f3236d38-b802-490c-940d-432656301732" />
+<img width="730" height="655" alt="" src="https://github.com/user-attachments/assets/be1cd6db-7803-4947-b245-e83f1c2ef6e4" />
+<img width="486" height="508" alt="" src="https://github.com/user-attachments/assets/4bd0fbbe-fc56-4f85-8eba-e9eb7c5c69cb" />
+<img width="456" height="671" alt="" src="https://github.com/user-attachments/assets/42f9a2d8-17c5-4d63-983b-bbe71864b826" />
+<img width="429" height="515" alt="" src="https://github.com/user-attachments/assets/d5c253ce-72ef-4430-87eb-b3bf9c2061cb" />
 
 
 
 # Week 6
-Maandag: license toevoegen, readme toegevoegd, styling overzicht pagina, ESling toegevoegd
 
-Uit de feedback van Ivo in week 5 kwam naar voren dat we nog geen license hebben toegevoegd en de Readme nog moeten aanvullen. Dit heb ik maandag allemaal toegevoegd. Ik heb onderzoek gedaan naar andere Readme's wat er meestal in staat. Hieruit heb ik een lijstje gemaakt wat ik ga schrijven. De demo en to-do lijst kan pas aan het einde van het project toegevoegd worden. Ik heb alles zo veel goed mogelijk uitgelegd voor andere developers. In de 2de les van de dag heeft Ivo nog uitgelegd wat in de Readme moest komen, hierdoor heb ik nog een aantal dingen toegevoegd zoals Contributing,  Code of Conduct en license.
+## License, Readme & ESlint
+
+Uit de feedback van Ivo in week 5 kwam naar voren dat we nog geen license hebben toegevoegd en de Readme nog moeten aanvullen. Dit heb ik maandag allemaal toegevoegd. Ik heb onderzoek gedaan naar andere Readme's wat er meestal in staat. Hieruit heb ik een lijstje gemaakt wat ik ga schrijven. De demo en to-do lijst kan pas aan het einde van het project toegevoegd worden. Ik heb alles zo veel goed mogelijk uitgelegd voor andere developers. In de 2de les van de dag heeft Ivo nog uitgelegd wat in de Readme moest komen, hierdoor heb ik nog een aantal dingen toegevoegd zoals Contributing, Code of Conduct en license.
 
 Bron voor readme: https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/
 De license heb ik toegevoegd door eentje te zoeken bij https://choosealicense.com/
 
-Wij hebben besloten voor de MIT license te gaan, aangezien onze Github open is en iedereen pull request zou kunnen doen.  
+Wij hebben besloten voor de MIT license te gaan, aangezien onze Github open is en iedereen pull request zou kunnen doen. In de contributing heb ik wel uitgelegd dat alleen een teamlid van Team 4 een pull request kan goedkeuren. Ik heb nog nooit een Readme geschreven, dus ik vond het erg leerzaam om dit te doen. 
 
+Vervolgens heb ik in ons project een ESlint toegevoegd aan de javascript. Ik heb nog geen rules toegevoegd, dit wil ik later toevoegen nadat we hebben besproken waar wij de meeste fouten maken. We hebben nu alleen 3 fouten op onze server staan, omdat we een paar const hebben aangeroepen maar nooit gebruiken. Later kunnen wij kijken of we deze kunnen weghalen. 
 
+<img width="520" height="91" alt="" src="https://github.com/user-attachments/assets/618e5bac-eced-44bc-b4ca-01e6018c4ef2" />
 
-Dinsdag : populair searches naar filter app
-Donderdag: Header responsive, merge conflict met Julia W van de a, 
+## Styling overzichtpagina & populair searches
+Deze week heb ik ook het overzichtpagina kunnen afronden. Ik heb de populair searches buttons laten werken. Wanneer je nu op een knop klikt, ga je naar het filterpagina waar de filter al toegepast is. Ik wist niet echt hoe is dit voor elkaar zou moeten krijgen, ik heb aan ChatGPT gevraagd wat voor manier dit het makkelijkste is om te doen. Hij gaf aan dat elke knop eigelijk gewoon een linkje naar is naar de filterpagina waar het filter toegepast is. Dit linkje heb ik in de href gezet, maar hij linkte alleen naar de filterpagina en niet dat de filteroptie actief is. Ik miste in de EJS van de filterpagina een if statement als de condition waar is dan checked hij de knop aan. Toen ik dit had toegevoegd deed hij het. Eigelijk is heb best simpel. 
 
+EJS overzicht: <a href="/filter?company=BOLD Company">BOLD company</a>
+EJS filterpagina: <%= filters.company === "BOLD Company" ? "checked" : "" %>>>
+
+Toen alles werkte ben ik begonnen aan de opmaak. Ik wou de h1 tekst en eerst p in het midden en andere kleur. Toen ik deed deed gingen ook de h1 van kaartjes mee in de styling. Ik wil niet nog steeds zo min mogelijk classes gebruiken dus ik probeerde het met nth-of-type, maar dit werkte niet. Ik wist zeker dat er een andere oplossing zou zijn dan alleen een nieuwe class aanmaken. Ik ging terug naar mijn css van front end development (ik neem deze code vaak als voorbeeld, omdat ik hier veel met css heb gewerkt zonder classes). Toen ontdekte ik weer > en +, ik was dit helemaal vergeten. > in voor de eerste volgende child element in dit specifieke parent. + is een combinatie van dezelfde child in 1 parent. Omdat de h1 van kaartje niet in een section staat kon ik gewoon .overzicht section h1 + p doen. Ik wil aan het einde van het project door mijn css code ga om te kijken of ik niet onnodig classes gebruik. 
+
+Daarnaast heb ik een achtergrond afbeelding (gemaakt op Canva) toegevoegd voor een mooiere styling. Ik heb de background op fixed gezet, anders ging hij veranderen als je de zoekbalk ging gebruiken. 
+
+<img width="312" height="332" alt="Scherm­afbeelding 2026-03-20 om 12 43 56" src="https://github.com/user-attachments/assets/06fac6d6-6e46-4ee1-adcf-8a81f6bcb7ee" />
+
+<img width="1412" height="694" alt="" src="https://github.com/user-attachments/assets/c8d21d19-fce7-4137-ac3c-cc6aa3a941fc" />
+
+## Toegankelijkheid
+
+Ik wil de toegankelijkheid verbeteren door de website responsive te maken. Mijn overzicht pagina is al responsive. Nu wil heb ik de header en footer ook responsive gemaakt. Voor de header had ik hier een hamburger menu voor nodig. Deze code heb ik ook van mijn Front end website. 
+
+<img width="456" height="439" alt="Scherm­afbeelding 2026-03-20 om 12 47 13" src="https://github.com/user-attachments/assets/692871af-7e67-46f2-93a9-2221833edb12" />
+<img width="363" height="678" alt="Scherm­afbeelding 2026-03-20 om 12 47 51" src="https://github.com/user-attachments/assets/3e0cecb6-f30f-416d-bff3-c04ee13410ee" />
+
+## Merge conflict css
+We hadden elkaar code nodig voor de verdere uitwerking. Tijdens het mergen kwamen we er achter dat de stijlen van onze pagina's waren veranderd door de code van Julia W. We hebben samen met de 4e alles besproken en gekeken waar de foute lagen. Julia W had een form action nodig voor haar code van favorieten in de kaartjes. Hierdoor zagen al onze kaartjes er heel anders uit. We moesten dus allemaal los bij onze pagina deze code weer verbeteren. We hadden ook wat conflicten door algemene stijlingen. 
+
+Het is echt belangrijk dat wanneer we elkaars code aanpassen wij dit goed communiceren en kijken of dit geen negatief effect heeft om de code van iemand anders. Gelukkig hebben we dit goed kunnen beschrijven. 
