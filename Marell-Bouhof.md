@@ -124,4 +124,16 @@ Ik wil de toegankelijkheid verbeteren door de website responsive te maken. Mijn 
 ## Merge conflict css
 We hadden elkaar code nodig voor de verdere uitwerking. Tijdens het mergen kwamen we er achter dat de stijlen van onze pagina's waren veranderd door de code van Julia W. We hebben samen met de 4e alles besproken en gekeken waar de foute lagen. Julia W had een form action nodig voor haar code van favorieten in de kaartjes. Hierdoor zagen al onze kaartjes er heel anders uit. We moesten dus allemaal los bij onze pagina deze code weer verbeteren. We hadden ook wat conflicten door algemene stijlingen. 
 
-Het is echt belangrijk dat wanneer we elkaars code aanpassen wij dit goed communiceren en kijken of dit geen negatief effect heeft om de code van iemand anders. Gelukkig hebben we dit goed kunnen beschrijven. 
+Het is echt belangrijk dat wanneer we elkaars code aanpassen wij dit goed communiceren en kijken of dit geen negatief effect heeft om de code van iemand anders. Gelukkig hebben we dit goed kunnen beschrijven.
+
+
+# Week 7 
+## Responsive maken
+Voor de toegankelijkheid van de website heb ik alle pagina's responsive gemaakt. Zo is hij op telefoon ook te gebruiken. Ik heb dit gedaan door @media(max-width: 800px). Omdat ons ontwerp niet heel moeilijk is heb ik vooral de grid en flexbox weggehaald zodat alles onder elkaar komt. Bij de inlog en registratie formulier moest ik de maten wat aanpassen. 
+
+<img width="465" height="567" alt="Scherm­afbeelding 2026-03-24 om 16 25 01" src="https://github.com/user-attachments/assets/44c04954-30ce-40a8-bbbd-f73f1b67c10c" />
+<img width="441" height="646" alt="Scherm­afbeelding 2026-03-24 om 16 25 25" src="https://github.com/user-attachments/assets/ab870ec3-d2b0-42d1-9a3f-dcbc6264e2e3" />
+
+
+
+## Dark light mode
