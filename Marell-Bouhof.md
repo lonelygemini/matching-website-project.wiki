@@ -120,6 +120,8 @@ Ik wil de toegankelijkheid verbeteren door de website responsive te maken. Mijn 
 
 <img width="456" height="439" alt="Scherm­afbeelding 2026-03-20 om 12 47 13" src="https://github.com/user-attachments/assets/692871af-7e67-46f2-93a9-2221833edb12" />
 <img width="363" height="678" alt="Scherm­afbeelding 2026-03-20 om 12 47 51" src="https://github.com/user-attachments/assets/3e0cecb6-f30f-416d-bff3-c04ee13410ee" />
+<img width="428" height="611" alt="Scherm­afbeelding 2026-03-24 om 16 26 04" src="https://github.com/user-attachments/assets/35f73332-aa0e-4d76-916a-3576274ff162" />
+
 
 ## Merge conflict css
 We hadden elkaar code nodig voor de verdere uitwerking. Tijdens het mergen kwamen we er achter dat de stijlen van onze pagina's waren veranderd door de code van Julia W. We hebben samen met de 4e alles besproken en gekeken waar de foute lagen. Julia W had een form action nodig voor haar code van favorieten in de kaartjes. Hierdoor zagen al onze kaartjes er heel anders uit. We moesten dus allemaal los bij onze pagina deze code weer verbeteren. We hadden ook wat conflicten door algemene stijlingen. 
@@ -135,5 +137,13 @@ Voor de toegankelijkheid van de website heb ik alle pagina's responsive gemaakt.
 <img width="441" height="646" alt="Scherm­afbeelding 2026-03-24 om 16 25 25" src="https://github.com/user-attachments/assets/ab870ec3-d2b0-42d1-9a3f-dcbc6264e2e3" />
 
 
-
 ## Dark light mode
+Ik heb een een dark light mode toegevoegd aan de website. Dit was wat moeilijker dan verwacht. Gelukkig hebben we alle kleuren in de root staan, ik heb aan chatGPT gevraagd om alle kleurcodes het tegenovergestelde te geven. Deze heb ik op de body.dark-mode gezet. Eerst had ik een slider toegevoegd 
+
+<img width="1436" height="698" alt="Scherm­afbeelding 2026-03-24 om 16 28 13" src="https://github.com/user-attachments/assets/5dc8c1e3-221e-459d-877c-b95375e23df7" />
+<img width="339" height="679" alt="Scherm­afbeelding 2026-03-24 om 16 31 58" src="https://github.com/user-attachments/assets/598aa351-6729-42ce-9ef6-fe85d908099c" />
+<img width="448" height="113" alt="Scherm­afbeelding 2026-03-24 om 16 32 18" src="https://github.com/user-attachments/assets/46774871-aad1-4347-a1f5-042b1ac52c13" />
+<img width="412" height="80" alt="Scherm­afbeelding 2026-03-24 om 16 32 41" src="https://github.com/user-attachments/assets/c57a35f4-c010-484f-938f-fa82b3d95ae4" />
+<img width="473" height="372" alt="Scherm­afbeelding 2026-03-24 om 16 33 28" src="https://github.com/user-attachments/assets/e7ffa37f-619f-4d26-9604-ea58d831218d" />
+
+
