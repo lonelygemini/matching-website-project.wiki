@@ -138,11 +138,10 @@ Voor de toegankelijkheid van de website heb ik alle pagina's responsive gemaakt.
 
 
 ## Dark light mode
-Ik heb een een dark light mode toegevoegd aan de website. Dit was wat moeilijker dan verwacht. Gelukkig hebben we alle kleuren in de root staan, ik heb aan chatGPT gevraagd om alle kleurcodes het tegenovergestelde te geven. Deze heb ik op de body.dark-mode gezet. Eerst had ik een slider toegevoegd 
+Ik heb een een dark light mode toegevoegd aan de website. Dit was wat moeilijker dan verwacht. Gelukkig hebben we alle kleuren in de root staan, ik heb aan chatGPT gevraagd om alle kleurcodes het tegenovergestelde te geven. Deze heb ik op de body.dark-mode gezet. Ik heb al eerder een switch gemaakt, maar ik wou nu ook dat de afbeeldingen mee gingen veranderen. Uiteindelijk was dit heel makkelijk te doen door een body.dark-mode class op de pagina of section die anders moet zijn. Ik heb een eventlistener in javascript gezet dat wanneer de darkmode is ingeschakeld hij de foto's van de header aanpast. Dit is een makkelijke manier wat dingen aanpassen die ik zeker vaker wilt gebruiken.
 
 <img width="1436" height="698" alt="Scherm­afbeelding 2026-03-24 om 16 28 13" src="https://github.com/user-attachments/assets/5dc8c1e3-221e-459d-877c-b95375e23df7" />
 <img width="339" height="679" alt="Scherm­afbeelding 2026-03-24 om 16 31 58" src="https://github.com/user-attachments/assets/598aa351-6729-42ce-9ef6-fe85d908099c" />
-<img width="448" height="113" alt="Scherm­afbeelding 2026-03-24 om 16 32 18" src="https://github.com/user-attachments/assets/46774871-aad1-4347-a1f5-042b1ac52c13" />
 <img width="412" height="80" alt="Scherm­afbeelding 2026-03-24 om 16 32 41" src="https://github.com/user-attachments/assets/c57a35f4-c010-484f-938f-fa82b3d95ae4" />
 <img width="473" height="372" alt="Scherm­afbeelding 2026-03-24 om 16 33 28" src="https://github.com/user-attachments/assets/e7ffa37f-619f-4d26-9604-ea58d831218d" />
 
