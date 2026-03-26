@@ -146,3 +146,12 @@ Ik heb een een dark light mode toegevoegd aan de website. Dit was wat moeilijker
 <img width="473" height="372" alt="Scherm­afbeelding 2026-03-24 om 16 33 28" src="https://github.com/user-attachments/assets/e7ffa37f-619f-4d26-9604-ea58d831218d" />
 
 
+## Github error
+Wanneer ik mij code wou mergen heb ik per ongeluk de main naar mijn branche gedaan in plaats van andersom. 
+
+
+
+
+
+
+
