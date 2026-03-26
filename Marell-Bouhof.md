@@ -145,9 +145,14 @@ Ik heb een een dark light mode toegevoegd aan de website. Dit was wat moeilijker
 <img width="412" height="80" alt="Scherm­afbeelding 2026-03-24 om 16 32 41" src="https://github.com/user-attachments/assets/c57a35f4-c010-484f-938f-fa82b3d95ae4" />
 <img width="473" height="372" alt="Scherm­afbeelding 2026-03-24 om 16 33 28" src="https://github.com/user-attachments/assets/e7ffa37f-619f-4d26-9604-ea58d831218d" />
 
+Ik heb ook de video toegevoegd aan de index pagina voor een professionelere uitstraling. Ik heb al eerder een video toegevoegd als achtergond, dus ik heb deze code herbruikt. 
 
 ## Github error
-Wanneer ik mij code wou mergen heb ik per ongeluk de main naar mijn branche gedaan in plaats van andersom. 
+Wanneer ik mij code wou mergen heb ik per ongeluk de main naar mijn branche gedaan in plaats van andersom. Ik was hierdoor al mijn code kwijt geraakt. Door onderzoek op het internet ben ik erachter gekomen dan je via de TimeLine in VSC kan zien wat je allemaal aangepast hebt, zo heb ik al mijn code weten terug te zetten. Gelukkig. 
+
+Toen ik dit gemerged had in de main was de styling van de andere pagina's helemaal verkeerd. Door te inspecteren in de browser kwam dit door wat classes die ook op andere pagina's gingen werken. Toen ik dit had weggehaald heb ik met Julia P en Julia W allemaal een pull request gedaan om elkaars code goed te hebben. Toen we dit gedaan hadden was al onze code weer verkeerd gestyled......... Font was weg, padding was anders, streep onder alle tekst, link naar profiel weg. Helemaal klaar mee.
+
+Uiteindelijk heb ik weer allemaal opnieuw gestyled, door inspecteren te gebruiken. Dit ging gelukkig sneller dan verwacht. Wanneer ik alles in de main ging zetten was de styling weer anders wanneer je inlogt. Na even wachten ging dit weg. Ik had samen met Julia P de code in verkeerd was aangepast en nu klopt het weer. 
 
 
 
