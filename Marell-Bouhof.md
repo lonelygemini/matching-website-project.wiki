@@ -155,6 +155,14 @@ Toen ik dit gemerged had in de main was de styling van de andere pagina's helema
 Uiteindelijk heb ik weer allemaal opnieuw gestyled, door inspecteren te gebruiken. Dit ging gelukkig sneller dan verwacht. Wanneer ik alles in de main ging zetten was de styling weer anders wanneer je inlogt. Na even wachten ging dit weg. Ik had samen met Julia P de code in verkeerd was aangepast en nu klopt het weer. 
 
 
+# Week 8
+## Eslint uitbereiden
+
+## Responsive opnieuw
+
+## 
+
+
 
 
 
