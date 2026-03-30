@@ -160,7 +160,7 @@ Uiteindelijk heb ik weer allemaal opnieuw gestyled, door inspecteren te gebruike
 
 ## Responsive opnieuw
 
-## 
+## overzicht pagina
 
 
 
