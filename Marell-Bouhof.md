@@ -157,8 +157,19 @@ Uiteindelijk heb ik weer allemaal opnieuw gestyled, door inspecteren te gebruike
 
 # Week 8
 ## Eslint uitbereiden
+Ik had Eslint al eerder toegevoegd, maar nog geen regels aangemaakt. Ik heb eerst opgezocht welke regels ik nodig had voor de JS. Dit heb ik gedaan via deze bron: https://eslint.org/docs/latest/rules/. De structuur van de config was voor mij nog onbekend dus ik heb veel online gekeken hoe andere het deden. Voordat ik de rules aanmaakte kreeg ik alleen error bij de server dan een aantal woorden undefined waren, voor de rest niks ergs. Toen ik de rules ging toevoegen kreeg ik geen problems meer te zien. Dit kwam omdat ik niet de file van js had aangeroepen in deze regel; files: ['**/*.ejs', '**/*.html', '**/*.js']. Toen ik de eslint ging runnen in de terminal kreeg ik veel errors te zien, maar deze waren niet in het vak van problems te zien. Heel onoverzichtelijk voor mij. Uitendelijk had ik er met Ivo naar gekeken en die wist ook niet wat het probleem was, omdat alles wat ik deed goed leek. Na VSC helemaal te sluiten en opnieuw op te starten deed hij het wel opeens weer. 
+
+<img width="485" height="529" alt="Scherm­afbeelding 2026-03-30 om 12 39 18" src="https://github.com/user-attachments/assets/fc0602b3-15c3-4afe-936a-9cc6a1280edb" />
+<img width="485" height="258" alt="Scherm­afbeelding 2026-03-31 om 14 59 36" src="https://github.com/user-attachments/assets/463ddcdb-06ae-48ca-b557-2f820f163d0a" />
+
+Toen ik deze problems te zien kreeg heb ik ook een rule aangemaakt an undefinied niet uitmaakt, anders moesten we veel code veranderen. Hier kunnen we in de toekomst wel wat aan doen. De overige problems heb ik handmatig allemaal opgelost. Het was veel ; "" ipv '' en inspringen verkeerd. Nu hebben we geen problems meer. 
+
+Ik heb ook rules aangemaakt voor html en ik wou deze problems bekijken, maar omdat het bestand ejs niet als html ziet zie je deze problemen niet. Ik had hier Ivo weer om hulp gevraagd, maar die wist zelf hier ook geen raad mee. Danny had het wel eens gedaan, maar die gaf aan dat dat ingewikkeld is. Uit aanbeveling van Ivo heb ik dit laten liggen vanwege de tijdsdruk. In de toekomst zou ik zeker willen weten hoe dit op html of css werkt. 
+
 
 ## Responsive opnieuw
+Tijdens het mergen op maandag hebben we weer gehad dat de styling aangepast werd. Dit was bij het overzicht pagina en mijn responsive code was helemaal weg. 
+
 
 ## overzicht pagina
 
