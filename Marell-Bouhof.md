@@ -168,7 +168,7 @@ Ik heb ook rules aangemaakt voor html en ik wou deze problems bekijken, maar omd
 
 
 ## Responsive opnieuw
-Tijdens het mergen op maandag hebben we weer gehad dat de styling aangepast werd. Dit was bij het overzicht pagina en mijn responsive code was helemaal weg. 
+Tijdens het mergen op maandag hebben we weer gehad dat de styling aangepast werd. Dit was bij het overzicht pagina en mijn responsive code was helemaal weg. Ik heb in mijn vorige branches gekeken of ik de code terug kon vinden via de timeline, maar nergens was deze te zien. Ik denk dat hij verloren is gegaan tijdens de merge conflict op te lossen. 
 
 
 ## overzicht pagina
