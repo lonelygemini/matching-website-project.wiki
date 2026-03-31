@@ -53,7 +53,162 @@ Toen dit af was ben ik begonnen aan de styling. De basis was al gedaan, want die
 Bij het uploaden van de profielfoto heb ik hulp gevraagd aan Sonja. Hierdoor had ik de basis dat je een bestandje toe kon voegen. Ik heb dit gedaan met multer. Dit is een middleware die speciaal is gemaakt voor het uploaden van data. In mijn geval zijn dat alleen images. De images die je upload komen in het mapje images>uploads te staan. De opmaak was nu nog heel lelijk en het was ook nog niet gelukt om de profielfoto te weergeven na het registreren of inloggen. We hadden in de les geen tijd meer hiervoor, dus ik heb dit even geparkeerd en ben verder gegaan aan de profielpagina. 
 
 ## Profielpagina
-Ik ben als eerst begonnen met de data ophalen die op de profielpagina moet komen te staan. Dit ging gelukkig vrij makkelijk met                            <p><%= data.name %></p>. Luna had het op deze manier gedaan bij de kaartjes, dus ik had aan haar gevraagd hoe je dit moest doen. Nu heb je natuurlijk een sessie nodig om de computer te laten weten wie er is ingelogd. 
+Ik ben als eerst begonnen met de data ophalen die op de profielpagina moet komen te staan. Dit ging gelukkig vrij makkelijk met                            <p><%= data.name %></p>. Luna had het op deze manier gedaan bij de kaartjes, dus ik had aan haar gevraagd hoe je dit moest doen. 
+
+Nu heb je natuurlijk een sessie nodig om de computer te laten weten wie er is ingelogd. Dus ik had aan Ivo hulp gevraagd hoe je dit moest doen. Hij had me verwezen naar https://expressjs.com/en/resources/middleware/session.html. Ik heb dit proberen te volgen en vond het best moeilijk. Uiteindelijk had ik het idee dat het goed was gegaan, maar deed hij het niet. Dit kwam uiteindelijk omdat Julia Wang al sessies had gebruikt voor haar favorieten pagina. Ik heb dus uiteindelijk gebruik kunnen maken van haar sessie. 
+
+Dit is de server.js code: 
+app.get('/profiel', async (req, res) => {
+  // 1. Check of de gebruiker in de sessie staat
+  if (!req.session.user) {
+      return res.redirect('/inlog'); // Niet ingelogd? Terug naar inloggen.
+  }
+
+  try {
+      const db = client.db(process.env.DB_NAME_USERS);
+      const collection = db.collection(process.env.DB_COLLECTION_USERS);
+
+      // 2. Zoek de gebruiker op basis van de ID in de sessie
+      // We gebruiken req.session.user._id die je in verwerkForm hebt opgeslagen
+      const gebruiker = await collection.findOne({ 
+          _id: new ObjectId(req.session.user._id) 
+      });
+
+      // 3. Stuur de gevonden gegevens naar de pagina
+      res.render('pages/profiel', { 
+          data: gebruiker 
+      });
+  } catch (error) {
+      console.error("Fout bij laden profiel:", error);
+      res.status(500).send("Fout bij laden profiel");
+  }
+});
+
+Om de data te stylen heb ik een class om de data heen gezet en grid gebruikt. 
+
+De styling moest uiteindelijk hetzelfde worden als de favorietenpagina. Dit was nog niet helemaal het geval. Ik vond het lastig om in de code van Julia Wang te duiken, want als ik styling over probeerde te nemen klopte de styling van de data niet. Zo heb ik meerdere dingen geprobeerd, maar het lukte niet helemaal. Het leek mij daarom een goed idee om gewoon zelf de styling helemaal kloppend te maken en dan kijken of ik mijn styling kan toevoegen op de pagina van Julia Wang (favorietenpagina). Dit was gelukt. Ik heb de section class profiel gebruikt, waardoor de basisstyling hetzelfde is voor beide pagina's. Ik heb hierdoor ook 2 classes kunnen verwijderen op de favorietenpagina. Ik heb hier alleen geen screenshot van gemaakt, dus ik ben vergeten welke dat zijn helaas. Ik ben blij dat het gelukt is, want dit voorkomt dubbele css. 
+
+## Edit knop en delete knop
+Toen de basis van de profielpagina af was ben ik begonnen aan de delete en edit knop. 
+
+Delete knop: 
+Bij de delete knop heb ik eerst gewoon een knop gemaakt, dat als je erop klikte je account gelijk werd verwijderd. Dit alleen om te checken of het me gelukt was. Ik heb later nog een pop-up toegevoegd die nog een keer vraagt of je het zeker weet? Dit leg ik uit bij week 8, want in week 8 heb ik dit aangepast. 
+
+Edit knop:
+Voor de edit knop heb ik een nieuwe pagina gemaakt waar je heen gaat als je op deze knop klikt: editprofiel.ejs. Hierin heb ik een formulier gemaakt met verschillende input velden. Hier 1 voorbeeld:
+<label>Naam: <input type="text" name="name" value="<%= data.name %>"></label>
+
+De server.js kijkt eerst of de gebruiker is ingelogd en als dat zo is haalt hij de data op die bij jou unieke id horen. Je krijgt je data te zien en kan deze bewerken. Als de gegevens zijn aangepast wordt dat weer met de POST route naar je profielpagina gepost. Met UpadateOne en Set word de nieuwe data overschreven in de database. 
+
+// ===============================
+// EDIT PROFIEL
+// ===============================
+app.get('/editprofiel', async (req, res) => {
+  if (!req.session.user) return res.redirect('/inlog');
+
+  const db = client.db(process.env.DB_NAME_USERS);
+  const gebruiker = await db.collection(process.env.DB_COLLECTION_USERS).findOne({ 
+      _id: new ObjectId(req.session.user._id) 
+  });
+
+  res.render('pages/editprofiel', { data: gebruiker });
+});
+app.post('/update-profiel', async (req, res) => {
+  try {
+      const db = client.db(process.env.DB_NAME_USERS);
+      const collection = db.collection(process.env.DB_COLLECTION_USERS);
+
+      await collection.updateOne(
+          { _id: new ObjectId(req.session.user._id) },
+          { $set: {
+              name: req.body.name,
+              woonplaats: req.body.woonplaats,
+              email: req.body.email
+          }}
+      );
+
+      // Update ook de sessie als de naam of email is veranderd
+      req.session.user.email = req.body.email;
+      
+      req.session.save(() => {
+          res.redirect('/profiel');
+      });
+  } catch (error) {
+      res.send('Fout bij het bijwerken van je profiel.');
+  }
+});
+
+# Week 6
+Aan het begin van deze week begonnen we weer met het mergen van onze code's. Dit zorgde weer voor de nodige foutjes, zoals het bijna altijd is.... De delete knop en toevoegen aan favorieten werkte niet meer. Dit kwam uiteindelijk door de req.session.user. Dit was niet overal op dezelfde manier aangeroepen. Toen ik dit overal had aangepast werkte het allemaal wel weer gelukkig. 
+
+Profielfoto upload styling
+Ik had hier de basis al van, maar ik wilde dat je de profielfoto in de header te zien zou krijgen en op de profielpagina. Ik wilde dit eerst aan Sonja vragen, maar hier was ik door allerlei merge conflicten niet aan toe gekomen. Ik ben dit thuis zelf gaan proberen, omdat ik dit graag af wilde hebben. Ik dacht als het niet lukt, dan vraag ik het alsnog de volgende les. Het is met behulp van Gemini gelukt. Het was een hele klus, maar dan heb je wel wat. 
+
+k heb gebruik gemaakt van Multer. Dit heb ik bij de dependencies gezet:
+
+const multer = require('multer');
+const path = require('path'); 
+
+En dit is mijn Mulder Setup:
+const storage = multer.diskStorage({
+  destination: (req, file, cb) => {
+    cb(null, 'static/images/uploads'); 
+  },
+  filename: (req, file, cb) => {
+    const uniqueSuffix = Date.now() + '-' + Math.round(Math.random() * 1E9);
+    cb(null, uniqueSuffix + path.extname(file.originalname)); 
+  }
+});
+const upload = multer({ storage: storage });
+
+Ik heb in mijn static > images een uploads file aangemaakt. Hier worden de profielfoto’s geüpload. 
+
+Toen dit klaar was moest ik in mijn registratieformulier natuurlijk aangeven dat er een profielfoto moest toegevoegd worden. app.post('/nieuweregistratie', upload.single('profielfoto'), async (req, res) => {
+Hiervoor heb ik upload.single(‘profielfoto’) in het zinnetje toegevoegd. 
+
+De code hieronder is om aan te geven dat de profielfoto getoond wordt en als er geen profielfoto meegegeven wordt dat dan gewoon het illustratie bestandje tevoorschijn komt. 
+  const fotoPad = req.file 
+    ? '/images/uploads/' + req.file.filename 
+    : '/images/profiel.png';
+
+
+Dit heb ik bij de const nieuwUser toegevoegd. Dit zorgt ervoor dat de profielfoto mee gaat met de gegevens van de nieuwe gebruiker (nieuwUser)
+    profielfoto: fotoPad,
+
+
+Toen dit af was ben ik verder gegaan met de styling, want het ziet er nu niet uit. In de profiel ejs heb ik een extra class : .profiel-content aan de data toegevoegd. Dit was nodig om de profielfoto boven de gegevens te krijgen. Hier heb ik ook een display flex aan toegevoegd en een flex-direction: column; Om zo alle gegevens weer naast elkaar te krijgen, maar wel onder de profielfoto. 
+
+De profielfoto in de header had ook wat styling nodig. Hiervoor heb ik ook een extra div class moeten gebruiken. Ik heb div class logo-styling gebruikt om het logo img anders te stylen dan de profielfoto img. Ik ga in de les nog even vragen of dit wellicht ook nog op een andere manier zou kunnen. 
+
+## Puntjes op de i:
+Wat wil ik deze week en volgende week nog verbeteren:
+
+Eigenlijk heb ik alles ongeveer af wat ik af moest hebben, maarrr eigenlijk is het natuurlijk nooit klaar:
+
+- Ik wil nog graag een melding toevoegen als je op de delete knop klikt met de tekst: weet je zeker dat je wilt verwijderen. 
+- Ik wil de knop van het bestand toevoegen opmaken.
+- Ik wil graag alle styling na gaan en waar nodig nog dingen aanpassen om het te perfectioneren.
+- Ik wil Marell helpen met het responsive maken van alle pagina’s.
+- Ik wil de overgang tussen de profielpagina en de favorietenpagina soepeler laten verlopen.
+
+# Week 7 
+Deze week was voor de laatste puntjes op de i. Ik begon met de styling van het bestand toevoegen. Ik heb dit aan Sonja gevraagd, maar ze zei dat dit een enorme uitdaging is en dat je dat niet zomaar kan doen, omdat een input type file een standaard (ouderwetse) styling heeft. Ik wilde dit wel heel graag doen, omdat het echt heel lelijk is. Dus met veel hulp van Gemini is het me gelukt. Omdat ik hier nog best lang mee bezig ben geweest, ben ik het helemaal vergeten te documenteren. Ik probeer het nu even achteraf zo goed mogelijk uit te leggen. 
+
+De input type kan je zelf dus niet helemaal stylen, maar de oplossing hiervoor was om een label om de input type te zetten. Een label is functioneel gekoppeld aan een input, dus als je hierop klikt krijg je gewoon dezelfde functie als de input, maar dan met een mooiere styling natuurlijk. 
+
+  <label> 
+      <span class="profielfoto-registratie">
+        <img src="/images/profiel.png" alt="profiel icoon">
+        <span class="plus-icon" aria-hidden="true">+</span>
+      </span>
+      <input type="file" name="profielfoto" id="profielfoto-input" accept="image/*">
+    </label>
+
+De standaard styling heb ik weggehaald door: display none. 
+Toen deze weg was kon ik met de styling beginnen. Door de span class heb ik de cirkel kunnen stylen en heb ik daarin de afbeelding van het  profielicoon en het plusje toegevoegd. Om het plusje heb ik weer een anders span class, omdat dit een andere styling nodig heeft dan het profielicoon. 
+
+En toen was het eigenlijk gewoon gelukt!! Ik was super trots op mezelf dat dit was gelukt, omdat er door mijn docent werd aangegeven dat dit een moeilijk dingetje was. 
+
 
 
 
