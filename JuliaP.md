@@ -48,6 +48,12 @@ Dit is mijn server:
 <img width="1470" height="956" alt="server registratie2" src="https://github.com/user-attachments/assets/932cca88-1d7a-4970-b8f1-b6e4b219e8bb" />
 Toen dit af was ben ik begonnen aan de styling. De basis was al gedaan, want die is hetzelfde als de inlog. Ik moest alleen de 1ste drie invoervelden aan de linkerkant plaatsen en de laatste drie aan de rechterkant. Ik heb chat gevraag hoe ik dit formulier dan kan aanroepen zonder er een nieuwe class aan toe te hoeven voegen. Dit kon dus met een id. Ik heb bij het registratieformulier het id: registratie-form gebruikt. Toen ben ik zelf aan de slag gegaan. Ik heb gebruik gemaakt van grid-template-columns. En dan 1fr, 1fr. De knop kwam dan rechts en alle invoerbalken bleven links. Na lang puzzelen heb ik gebruik gemaakt van divjes in mijn html. (zoals je kan zien op de afbeelding bij mijn html code). Deze divjes zorgen er natuurlijk voor dat de computer weet wat er bij elkaar hoort. Ik heb chat nog even om hulp gevraagd voor de aanroeping en heb de styling verder zelf gedaan. Dit ging gelukkig helemaal goed!
 
+# Week 5
+## Profielfoto uploaden bij het registratieformulier
+Bij het uploaden van de profielfoto heb ik hulp gevraagd aan Sonja. Hierdoor had ik de basis dat je een bestandje toe kon voegen. Ik heb dit gedaan met multer. Dit is een middleware die speciaal is gemaakt voor het uploaden van data. In mijn geval zijn dat alleen images. De images die je upload komen in het mapje images>uploads te staan. De opmaak was nu nog heel lelijk en het was ook nog niet gelukt om de profielfoto te weergeven na het registreren of inloggen. We hadden in de les geen tijd meer hiervoor, dus ik heb dit even geparkeerd en ben verder gegaan aan de profielpagina. 
+
+## Profielpagina
+Ik ben als eerst begonnen met de data ophalen die op de profielpagina moet komen te staan. Dit ging gelukkig vrij makkelijk met                            <p><%= data.name %></p>. Luna had het op deze manier gedaan bij de kaartjes, dus ik had aan haar gevraagd hoe je dit moest doen. Nu heb je natuurlijk een sessie nodig om de computer te laten weten wie er is ingelogd. 
 
 
 
