@@ -168,14 +168,43 @@ Ik heb ook rules aangemaakt voor html en ik wou deze problems bekijken, maar omd
 
 
 ## Responsive opnieuw
-Tijdens het mergen op maandag hebben we weer gehad dat de styling aangepast werd. Dit was bij het overzicht pagina en mijn responsive code was helemaal weg. Ik heb in mijn vorige branches gekeken of ik de code terug kon vinden via de timeline, maar nergens was deze te zien. Ik denk dat hij verloren is gegaan tijdens de merge conflict op te lossen. 
+Tijdens het mergen op maandag hebben we weer gehad dat de styling aangepast werd. Dit was bij het overzicht pagina en mijn responsive code was helemaal weg. Ik heb in mijn vorige branches gekeken of ik de code terug kon vinden via de timeline, maar nergens was deze te zien. Ik denk dat hij verloren is gegaan tijdens de merge conflict op te lossen. We hebben dus afgsproken wanneer we een merge conflict hebben die gezamenlijk op te lossen. Dit deden we al, maar toch niet goed genoeg dus. 
+
+Ik heb de profiel pagina, favorieten, inlog & registratie opnieuw responsive gemaakt. 
 
 
 ## overzicht pagina
+Het overzichtpagina was ook veranderd door het mergen. Ik heb dit samen met Luna opgelost. Het was ingewikkeld om de search bar van het overzicht te kopiëren naar, we waren vergeten de action veranderen naar de juiste ejs hierdoor ging de knop van filter naar overzicht. 
+Ook hebben ze een aparte styling gekregen omdat hij rechts gecentreerd moet in de filterpagina ipv overzicht. Wij kregen ook de ul niet rechts uitgelijnd, door Sonja hebben we margin-left: auto; gebruikt wat de oplossing was. Door position: absolute; z-index: 9999; kwam de ul boven de  jobcards. Door w3schools hebben we dit gevonden. 
 
+
+<img width="1413" height="616" alt="Scherm­afbeelding 2026-04-01 om 12 33 06" src="https://github.com/user-attachments/assets/4b416d7f-80d2-4fec-9bb8-eab583741
+<img width="450" height="285" alt="Scherm­afbeelding 2026-04-01 om 12 40 18" src="https://github.com/user-attachments/assets/0561bde7-919e-488f-8978-00413fc864cc" />
+f95" />
+
+wanneer de filter dicht ging moet de kaartjes 3 naast elkaar hebben en als hij open is 2 kaartjes. Uiteindelijk kwam dit door de aantal fr. Bij beide stonden er 3 in plaats van 2. Ik heb dit wel lang moeten uitzoeken. Uiteindelijk heb ik in chatGPT moeten zetten om te begrijpen waar de fout zat. De overige styling problemen heeft Luna zelf opgelost. 
 
 ## Light house
 
+Voor de toegankelijkheid hebben we onze eigen pagina's gecheckt in Lighthouse. De beoordeling was al hoog, maar ik heb een aantal dingen aangepast om het nog hoger te krijgen, zo heb ik bij de missende images een alt toegevoegd en bij de toggle van dark light mode en label tekst toegevoegd voor de Accessibility. Ik wist niet dat Light house bestond, ik vind het erg handig en ga dit zeker vaker gebruiken. 
 
+<img width="596" height="416" alt="Scherm­afbeelding 2026-03-26 om 14 07 21" src="https://github.com/user-attachments/assets/8004cc50-81b1-4a52-ab6b-8726c5da5cbd" />
+<img width="704" height="479" alt="Scherm­afbeelding 2026-03-31 om 13 38 24" src="https://github.com/user-attachments/assets/48913327-bdd0-4fa1-b477-e67376bcead9" />
+<img width="715" height="430" alt="Scherm­afbeelding 2026-03-31 om 13 25 46" src="https://github.com/user-attachments/assets/d0a914af-bd00-461a-96ad-0bebe5f46030" />
+<img width="436" height="115" alt="Scherm­afbeelding 2026-03-31 om 13 29 52" src="https://github.com/user-attachments/assets/f3198137-a914-4ad5-8359-e9c044c733be" />
+
+
+
+## Favorieten functie
+Bij de laatste merging in de functie van de favorieten pagina niet meer goed gaan werken. De code wat nu niet werkt is als je niet bent ingelogd dat je naar de inlog pagina word gestuurd wanneer je op 'toevoegen aan favorieten drukt' en wanneer je bent ingelogd de knop van 'toegevoegd aan favorieten' niet meer kunt uitschakelen.  
+
+Wij kwamen er zelf niet uit dus we hebben hier samen met Ivo naar gekeken. Hij had met tekeningen uitgelegd hoe onze server werkt en waarom een knop laten werken met alleen inloggen moeilijker is dan een hele pagina. Hierdoor leer ik veel, ook hoe ik kan zien waar de fout ligt. Door de console keken we of de users en data juist gevonden werd, dit was zo. Uiteindelijk bleek het niet kunnen uitzetten van de knop aan de res.redirect te liggen in plaats van een res.json. Het checken dat iemand ingelogd is moet via het kaartje.ejs gebeuren en niet de favorites pagina. Dit heb ik toegevoegd. 
+
+Julia W heeft ervoor gezorgd dat de remove knop weer werkte.
+
+
+<img width="477" height="145" alt="Scherm­afbeelding 2026-04-01 om 13 14 33" src="https://github.com/user-attachments/assets/cb8a9f47-217d-4ff5-bf10-ad507682f5a3" />
+
+<img width="668" height="329" alt="Scherm­afbeelding 2026-04-01 om 13 14 01" src="https://github.com/user-attachments/assets/920d1cfa-e6db-4d17-a2c1-a169a5b1ca96" />
 
 
