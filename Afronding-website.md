@@ -2,23 +2,23 @@
 
 
 ## Wat we nog hadden willen dat als we meer tijd hadden
-** Css opschonen**
+**Css opschonen**
 
 
-** Minder classes gebruiken**
+**Minder classes gebruiken**
 
 
-** 1 database **
+**1 database**
 
 
-** ESlint op html en css**
+**ESlint op html en css**
 
 
-** filterfunctie op titel**
+**Filterfunctie op titel**
 
 
-** Profielfoto op registratie**
+**Profielfoto op registratie**
 
 
-** Betere security**
+**Betere security**
 
