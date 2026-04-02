@@ -11,7 +11,7 @@ Dit kwam omdat het lettertype het soms niet deed in de browser. Als we meer tijd
 We hebben heel veel classes gebruikt. Nou is dit natuurlijk heel vaak ook nodig als je een ingewikkelde styling hebt en met meerdere pagina's werkt, maar wij denken dat dit wel minder kan. Als we meer tijd hadden gehad, dan hadden we dit na willen lopen en onze code willen opschonen. Dit scheelt uiteindelijk ook weer in de regels CSS. 
 
 **1 database**
-
+We begrepen nog niet heel goed hoe MongoDB werkte. Hierdoor hebben we perongeluk in 2 databases gewerkt. (Julia P) In de database Users voor alle gebruikers en (Marell, Luna, Julia W) in de database jobs voor de gegevens van de API. We hebben dit voor nu zo gelaten, omdat we later in het project er pas achter kwamen. We zouden heel veel dingen opnieuw moeten doen om dit weer te laten werken. Voor de volgende keer weten we wat we moeten doen, dus we hebben er wel van geleerd. 
 
 **ESlint op html en css**
 
@@ -20,14 +20,17 @@ We hebben heel veel classes gebruikt. Nou is dit natuurlijk heel vaak ook nodig 
 
 
 **Profielfoto op registratie**
-
+Bij de registratie hebben we nu een melding toegevoegd om de gebruiker te laten weten dat er een profielfoto is toegevoegd. Dit is natuurlijk al goed voor de feedback, maar als we meer tijd hadden, dan hadden we gelijk de profielfoto toegevoegd willen hebben als feedback dat het is gelukt. 
 
 **Betere security**
+We hebben nu gebruik gemaakt van bcrypt en hash. Op deze manier kan je het echte wachtwoord van de gebruiker niet in de database zien. We hebben deze methode gebruikt, omdat deze werd aangeraden door de docent. Er is natuurlijk nog veel meer security die je kan toevoegen, zoals rate limiting, account lockout. 
 
+Als we de website live zouden zetten, dan zouden we natuurlijk ook denken aan https. Nu werken we in http en dat is prima voor tijdens het bouwen van de website. Volgensmij gebeurt dit bij veel hostingpartijen automatisch..? Maar dat weet ik niet zeker. Https zorgt ervoor dat als iemand de data onderschept, ze alleen onleesbare tekst zien. 
 
 **Detail uitgelicht vacatures**
 
 **Dark/Light mode**
+De dark/light mode werkt, alleen nog niet zoals we willen. Als je naar een andere pagina gaat dan valt hij weer weg. We zouden dit ook graag nog willen aanpassen. 
 
 ## Feedback teamgenoten
 ### Feedback van Julia Poort
