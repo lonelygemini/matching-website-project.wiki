@@ -114,6 +114,10 @@ Daarnaast heb ik een achtergrond afbeelding (gemaakt op Canva) toegevoegd voor e
 
 <img width="1412" height="694" alt="" src="https://github.com/user-attachments/assets/c8d21d19-fce7-4137-ac3c-cc6aa3a941fc" />
 
+
+Voor extra styling heb ik op de index een video toegevoegd als achtergrond, deze video is een copyright vrije video van het internet. Ik had voor mijn front end website ook een video achtergrond dus ik heb deze code als voorbeeld kunnen nemen. 
+
+
 ## Toegankelijkheid
 
 Ik wil de toegankelijkheid verbeteren door de website responsive te maken. Mijn overzicht pagina is al responsive. Nu wil heb ik de header en footer ook responsive gemaakt. Voor de header had ik hier een hamburger menu voor nodig. Deze code heb ik ook van mijn Front end website. 
@@ -145,7 +149,7 @@ Ik heb een een dark light mode toegevoegd aan de website. Dit was wat moeilijker
 <img width="412" height="80" alt="Scherm­afbeelding 2026-03-24 om 16 32 41" src="https://github.com/user-attachments/assets/c57a35f4-c010-484f-938f-fa82b3d95ae4" />
 <img width="473" height="372" alt="Scherm­afbeelding 2026-03-24 om 16 33 28" src="https://github.com/user-attachments/assets/e7ffa37f-619f-4d26-9604-ea58d831218d" />
 
-Ik heb ook de video toegevoegd aan de index pagina voor een professionelere uitstraling. Ik heb al eerder een video toegevoegd als achtergond, dus ik heb deze code herbruikt. 
+Ik heb ook de video toegevoegd aan de index pagina voor een professionelere uitstraling. Ik heb al eerder een video toegevoegd als achtergond, dus ik heb deze code herbruikt. Hierdoor was het makkelijk. Daarnaast heb ik een javascript code toegevoegd om een animatie op alle p en h1 te krijgen, zodat het mooi inlaad. 
 
 ## Github error
 Wanneer ik mij code wou mergen heb ik per ongeluk de main naar mijn branche gedaan in plaats van andersom. Ik was hierdoor al mijn code kwijt geraakt. Door onderzoek op het internet ben ik erachter gekomen dan je via de TimeLine in VSC kan zien wat je allemaal aangepast hebt, zo heb ik al mijn code weten terug te zetten. Gelukkig. 
