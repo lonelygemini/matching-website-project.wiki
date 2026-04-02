@@ -71,4 +71,19 @@ Tip: Stress niet te snel om kleine dingen, het is altijd op te lossen. Probeer o
 
 Algemeen: Ik ben erg trots op het eindresultaat wat wij behaald hebben. Op communicatie kunnen wij alleen verbeteren qua merging conflicts. Het is beter dat we dit misschien van het begin gezamenlijk oplossen om conflicten te vermijden. 
 
+### Feedback van Luna
+
+**Julia P**
+Top: Harde werker en erg gemotiveerd, weet ook lastige features voor onze website werkend te krijgen. Daarnaast ook heel prettig in de samenwerking, denkt mee en helpt waar nodig.
+Tip: Iets minder perfectionistisch zijn en jezelf niet te kritisch te beoordelen, want het werk ziet er al echt heel goed uit.
+
+**Julia W**
+Top: De pagina die ze heeft gemaakt is echt super mooi geworden. Ook is ze een harde werker en heeft actief deelgenomen aan het hele proces
+Tip: Soms iets beter communiceren, bijvoorbeeld door te laten weten wanneer je code hebt aangepast of door vragen te stellen binnen ons groepje als iets niet lukt, zodat het team altijd up-to-date blijft.
+
+**Marell**
+Top: Super fijn om mee samen te werken en denkt echt goed mee in oplossingen. Ze heeft niet alleen een sterke basis neergezet voor onze code, maar in het algemeen ook gewoon veel tijd en moeite in het project gestoken, wat je duidelijk terugziet. Ook is ze altijd bereid om te helpen als je ergens niet uitkomt. Daarnaast werkt zij geordend en gestructureerd, wat de samenwerking extra prettig maakt.
+Tip: Wat minder druk op jezelf leggen en niet alles zelf op pakken.
+
+
 
