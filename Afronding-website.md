@@ -85,5 +85,7 @@ Tip: Soms iets beter communiceren, bijvoorbeeld door te laten weten wanneer je c
 Top: Super fijn om mee samen te werken en denkt echt goed mee in oplossingen. Ze heeft niet alleen een sterke basis neergezet voor onze code, maar in het algemeen ook gewoon veel tijd en moeite in het project gestoken, wat je duidelijk terugziet. Ook is ze altijd bereid om te helpen als je ergens niet uitkomt. Daarnaast werkt zij geordend en gestructureerd, wat de samenwerking extra prettig maakt.
 Tip: Wat minder druk op jezelf leggen en niet alles zelf op pakken.
 
+Algemeen ben ik heel tevreden over het eindresultaat; we hebben hard gewerkt en ook al gingen er veel dingen mis, we gaven niet op en wisten alles altijd weer op te lossen. Daarnaast was het een fijne samenwerking.
+
 
 
