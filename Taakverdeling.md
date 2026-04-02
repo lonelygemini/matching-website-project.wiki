@@ -27,6 +27,7 @@
 * Algemene css
 * Job card (partials)
 * Eigen pagina templates (ejs)
+* Readme & linters
 
 ## Luna:
 * Filteren detail pagina
