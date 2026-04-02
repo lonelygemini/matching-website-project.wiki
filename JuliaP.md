@@ -291,13 +291,16 @@ Nu ben ik klaar en is het tijd voor de documentatie.
 De dingen die we nog graag hadden willen toevoegen staan in de gezamelijke wiki.
 
 Ik heb aan het eind mijn delen van de website in lighthouse gegooid. Hier kwam gelukkig en hele hoge score uit. 
-Indexpage:
+## Indexpage:
 <img width="383" height="834" alt="index" src="https://github.com/user-attachments/assets/3a40f506-7f26-4548-a710-0b7990b4830c" />
-Registratie:
+
+## Registratie:
 <img width="381" height="831" alt="registratie" src="https://github.com/user-attachments/assets/a3857667-c36f-4e87-924c-e6138c192798" />
-Inlog:
+
+## Inlog:
 <img width="382" height="831" alt="inlog" src="https://github.com/user-attachments/assets/52a708c7-acf7-45b3-80ea-b7cdfbee918b" />
-Profiel:
+
+## Profiel:
 <img width="380" height="832" alt="profiel" src="https://github.com/user-attachments/assets/d92325db-d862-478b-87de-bf2b20c9ab5c" />
 
 Je ziet dat ik bij de profielpagina en de indexpagina nog iets hoger had kunnen scoren op de accesibility. Dit gaat om kleine dingetjes, zoals een label toevoegen. Het gaat om de toggle van de dark light mode en een tekst in de header. Als het goed is hebben Marell en Luna deze dingen uiteindelijk aangepast. 
