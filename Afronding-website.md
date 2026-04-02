@@ -87,5 +87,16 @@ Tip: Wat minder druk op jezelf leggen en niet alles zelf op pakken.
 
 Algemeen ben ik heel tevreden over het eindresultaat; we hebben hard gewerkt en ook al gingen er veel dingen mis, we gaven niet op en wisten alles altijd weer op te lossen. Daarnaast was het een fijne samenwerking.
 
+### Feedback van Julia Wang
 
+**Julia Poort**
+_Top:_ Verdeelt de taken overzichtelijk en zorgt ervoor dat alles goed georganiseerd blijft. Als er iets misgaat, is zij de eerste die dit opmerkt en duidelijk communiceert met het team.
+_Tip:_ Misschien iets minder streng zijn voor kleine details en soms focussen op wat haalbaar is, zodat je niet te lang blijft hangen op één ding.
 
+**Luna Verduijn**
+_Top:_ Werkt zelfstandig en blijft gemotiveerd, zelfs wanneer ze tegen problemen aanloopt. Ze geeft niet snel op en zoekt naar oplossingen.
+_Tip:_ Misschien wat minder stressen over kleine dingen en tussendoor je werk (zoals je wiki) bijhouden, zodat het overzichtelijk blijft.
+
+**Marèll Bouhof**
+_Top:_ Lost problemen in de main branch na de merging. Ze vraagt actief de code van teamleden op, zodat ze alles zelf correct kan samenvoegen.
+_Tip:_ Misschien niet alles zelf willen doen en soms taken uit handen geven, zodat de werkdruk wat beter verdeeld wordt.
