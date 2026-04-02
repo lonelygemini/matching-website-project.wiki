@@ -91,10 +91,10 @@ De styling moest uiteindelijk hetzelfde worden als de favorietenpagina. Dit was 
 ## Edit knop en delete knop
 Toen de basis van de profielpagina af was ben ik begonnen aan de delete en edit knop. 
 
-Delete knop: 
+## Delete knop: 
 Bij de delete knop heb ik eerst gewoon een knop gemaakt, dat als je erop klikte je account gelijk werd verwijderd. Dit alleen om te checken of het me gelukt was. Ik heb later nog een pop-up toegevoegd die nog een keer vraagt of je het zeker weet? Dit leg ik uit bij week 8, want in week 8 heb ik dit aangepast. 
 
-Edit knop:
+## Edit knop:
 Voor de edit knop heb ik een nieuwe pagina gemaakt waar je heen gaat als je op deze knop klikt: editprofiel.ejs. Hierin heb ik een formulier gemaakt met verschillende input velden. Hier 1 voorbeeld:
 <label>Naam: <input type="text" name="name" value="<%= data.name %>"></label>
 
@@ -141,7 +141,7 @@ app.post('/update-profiel', async (req, res) => {
 # Week 6
 Aan het begin van deze week begonnen we weer met het mergen van onze code's. Dit zorgde weer voor de nodige foutjes, zoals het bijna altijd is.... De delete knop en toevoegen aan favorieten werkte niet meer. Dit kwam uiteindelijk door de req.session.user. Dit was niet overal op dezelfde manier aangeroepen. Toen ik dit overal had aangepast werkte het allemaal wel weer gelukkig. 
 
-Profielfoto upload styling
+## Profielfoto upload styling
 Ik had hier de basis al van, maar ik wilde dat je de profielfoto in de header te zien zou krijgen en op de profielpagina. Ik wilde dit eerst aan Sonja vragen, maar hier was ik door allerlei merge conflicten niet aan toe gekomen. Ik ben dit thuis zelf gaan proberen, omdat ik dit graag af wilde hebben. Ik dacht als het niet lukt, dan vraag ik het alsnog de volgende les. Het is met behulp van Gemini gelukt. Het was een hele klus, maar dan heb je wel wat. 
 
 k heb gebruik gemaakt van Multer. Dit heb ik bij de dependencies gezet:
@@ -212,10 +212,10 @@ En toen was het eigenlijk gewoon gelukt!! Ik was super trots op mezelf dat dit w
 # # Week 8
 Deze week staat nu echt in het teken van de laatste puntjes op de i zetten. We hebben eind vorige week weer alles proberen te mergen met elkaar. Dit was gelukt, maar zorgde weer voor de nodige foutmeldingen en styling veranderingen. We hebben het even zo gelaten en zijn dus maandagochtend begonnen met dit allemaal oplossen. Bij mijn pagina’s viel het gelukkig mee, dus ben ik gelijk begonnen met de puntjes op de i. Ik heb namelijk een melding toegevoegd als je een bestand hebt geselecteerd als profielfoto. Ik wilde eigenlijk eerst proberen om ook de profielfoto gelijk mee te geven, maar ik was hier te lang mee bezig en het lukte telkens niet. Aangezien we nog genoeg te doen hebben deze week heb ik het bij de melding gelaten. Dit is gelukt met behulp van chat gpt. 
 
-|Melding profielfoto|
+## |Melding profielfoto|
 Ik heb een p tag toegevoegd met de tekst: Profielfoto is toegevoegd. Ik heb een id en een class aan deze tekst toegevoegd voor de styling en voor de javascript code. Bij de styling heb ik een fade-in toegevoegd met keyframes. Dit zorgt ervoor dat ik niet nog meer ingewikkelde code hoef toe te voegen aan mijn javascript.  Marell had al een javascript bestand gemaakt, dus ik heb in dit bestand mijn code gezet. Ik heb met een if else gewerkt, want je moet de melding alleen te zien krijgen als je een ook daadwerkelijk een bestand hebt toegevoegd. Ook is display:none hier een hele belangrijke voor geweest, want dit zorgt ervoor dat de melding niet in de weg staat. 
 
-javascript:
+##javascript:
 {
   const initFotoMelding = () => {
     const fotoInput = document.getElementById('profielfoto-input')
@@ -229,15 +229,15 @@ javascript:
   }
   document.addEventListener('DOMContentLoaded', initFotoMelding)
 }
-Html:
+## Html:
  <p id="upload-melding" class="upload-success-msg" aria-live="polite">
         ✅ Profielfoto is toegevoegd
     </p>
 
-|Delete melding|
+## |Delete melding|
 Ik heb de delete knop al een tijdje terug gemaakt, maar als ik tijd over had wilde ik ook een melding toevoegen met “weet je het zeker”. Het is namelijk raar dat je account dan gelijk is verwijderd en het is beter voor de user feedback om deze melding eerst nog te geven. Ik heb deze melding gemaakt met een dialog. Ook heb ik weer javascript gebruikt om alleen de melding te tonen wanneer je op de delete button klikt. Ik heb bij de styling van de knoppen nog gebruik gemaakt van een hoger voor de affordance en de feedforward. Zo weet de gebruiker dat je op de knop kan klikken en dat als je op de klop klikt je of terug gaat of je account verwijderd wordt. Ook heb ik standaard de nee, ga terug blauw gekleurd om te voorkomen dat gebruikers zonder te lezen op de ja, verwijder account knop klikken, terwijl ze dat helemaal niet willen. 
 
-Javascript:
+## Javascript:
 {
   const initDeleteDialog = () => {
     const dialog = document.getElementById('delete-dialog')
@@ -254,7 +254,7 @@ Javascript:
   }
   document.addEventListener('DOMContentLoaded', initDeleteDialog)
 }
-Html:
+## Html:
         <dialog id="delete-dialog">
                     <div class="dialog-content">
                         <h2>Weet je het zeker?</h2>
@@ -269,10 +269,10 @@ Html:
                     </div>
                 </dialog>
 
-|Hash toevoegen|
+## |Hash toevoegen|
 Je wilt natuurlijk niet dat de wachtwoorden van je gebruikers gehackt worden. Daarom hebben we hash gebruikt. Ik heb de link van dlo gebruikt, maar vond het nog wat ingewikkeld en was bang dat ik wat verkeerd zou doen, dus ik heb de link van de website in chatgpt gestuurd en gevraagd of hij het voor mij op een makkelijke manier kon uitleggen, zodat ik het zelf beter zou begrijpen. Op deze manier is het gelukt en was het eigenlijk best prima te doen. Ook heb ik wat onderzoek gedaan naar eventuele andere security. Ik heb wat dingen gelezen over https. Dit zorgt ervoor dat als je code onderschept wordt, er alleen maar onleesbare tekens staan. Ik kan me ergens vaag herinneren dat dit door Ivo is voorgedaan in de les. Ook heb ik wat dingen gelezen over rate limiting (beperkt het aantal inlogpogingen per IP-adres en Account lockout (blokkeert het account na een teveel aantal mislukt inlogpogingen). Dit zijn ook hele belangrijke dingen, maar ik heb het bij hash gehouden vanwege de tijd en omdat mijn docent dit had aangeraden. 
 
-Hoe heb ik hash toegevoegd:
+## Hoe heb ik hash toegevoegd:
 
 Ik moest het natuurlijk downloaden enzovoort.. Maar uiteindelijk hoefde ik alleen de verwerkform functie van de inlogpagina en de nieuweregistratie functie van de registratiepagina wat aan te passen. In de registratie moest ik aangegeven dat het nu om een hashed password ging en dat het wachtwoord eerst door de “blender” heen gehaald moest worden. 
 
