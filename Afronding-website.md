@@ -3,10 +3,12 @@
 
 ## Wat we nog hadden willen dat als we meer tijd hadden
 **Css opschonen**
+We hebben nu heel vaak op meerdere plekken het lettertype aangeroepen, terwijl we overal hetzelfde lettertype gebruiken. Ook hebben we op heel veel plekken de font weight aangeroepen, terwijl dit ook allemaal bij algemene styling kan. 
 
+Dit kwam omdat het lettertype het soms niet deed in de browser. Als we meer tijd hadden gehad, dan hadden we willen kijken waar dit aan lag en dit graag willen oplossen. Dit scheelt heel veel regels extra code. 
 
 **Minder classes gebruiken**
-
+We hebben heel veel classes gebruikt. Nou is dit natuurlijk heel vaak ook nodig als je een ingewikkelde styling hebt en met meerdere pagina's werkt, maar wij denken dat dit wel minder kan. Als we meer tijd hadden gehad, dan hadden we dit na willen lopen en onze code willen opschonen. Dit scheelt uiteindelijk ook weer in de regels CSS. 
 
 **1 database**
 
@@ -24,6 +26,8 @@
 
 
 **Detail uitgelicht vacatures**
+
+**Dark/Light mode**
 
 ## Feedback teamgenoten
 ### Feedback van Julia Poort
