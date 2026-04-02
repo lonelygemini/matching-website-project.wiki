@@ -22,3 +22,6 @@
 
 **Betere security**
 
+
+**Detail uitgelicht vacatures**
+
