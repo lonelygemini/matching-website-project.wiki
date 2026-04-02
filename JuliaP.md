@@ -287,8 +287,9 @@ const gebruikerGevonden = await collection.findOne({ email: emailInput });
 Wachtwoord vergelijken:
 const match = await bcrypt.compare(wachtwoordInput, gebruikerGevonden.wachtwoord);
 
-To do:
-Wachtwoord veranderen toevoegen. 
+Nu ben ik klaar en is het tijd voor de documentatie. 
+De dingen die we nog graag hadden willen toevoegen staan in de gezamelijke wiki.
+
 
 
 
