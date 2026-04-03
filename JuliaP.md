@@ -306,6 +306,19 @@ Ik heb aan het eind mijn delen van de website in lighthouse gegooid. Hier kwam g
 Je ziet dat ik bij de profielpagina en de indexpagina nog iets hoger had kunnen scoren op de accesibility. Dit gaat om kleine dingetjes, zoals een label toevoegen. Het gaat om de toggle van de dark light mode en een tekst in de header. Als het goed is hebben Marell en Luna deze dingen uiteindelijk aangepast. 
 
 
+# Zelfreflectie
+
+Ik kijk met een positieve blik terug op de afgelopen periode. De samenwerking van ons team was sterk! Ik vind dat ik daar ook een goede rol in heb gespeeld.
+
+Ik heb vaak om hulp gevraagd bij mijn teamgenoten, maar ook veel hulp gegeven. Vaak probeer ik het allemaal zelf uit te zoeken, maar ik kwam er deze periode achter dat hulp vragen vaak sneller is dan het helemaal zelf uitzoeken. Zo heeft Luna mij heel erg geholpen bij de data ophalen en Julia W bij het hosten van de website met render. 
+
+Ik hielp ook regelmatig bij iemand als ze even vastliepen. Vaak helpt een frisse blik al met het oplossen van een fout. Zo had Luna een keer dat haar hosten van haar website niet lukte. Dit kwam doordat ze in het verkeerde mapje zat. Ik keek er met een frisse blik naar en zag het gelukkig gelijk. 
+
+Tussendoor vroegen we ook veel feedback aan elkaar. Zo had ik wat twijfels over de styling van profielpagina. Moet er niet wat toegevoegd worden? Is het niet een beetje saai? Mijn teamgenoten vonden dat totaal niet en zeiden dat ik al trots moest zijn op wat me al was gelukt. Dit was fijn om te horen! 
+
+Kortom ben ik blij met mijn positie in dit team. Ik heb goed mijn best gedaan en hard gewerkt om dit resultaat te behalen. Toch vind ik dat ik Marell misschien wat meer had mag mogen helpen met het opzetten van het project. Ik heb aan het einde geholpen bij de README om het zo een beetje te compenseren, maar ik had dit gelijk al moeten doen. 
+
+
 
 
 
