@@ -69,3 +69,48 @@ Omdat we de data van jobs al in de database hadden, moest ik ervoor zorgen dat d
 Om de bookmark-card.ejs goed te kunnen testen en zien hoe het eruit ziet, heb ik tijdelijk data meegegeven via de server.js. Zo kon ik controleren of de template en styling correct werken voordat ik het koppel aan echte opgeslagen data.
 
 <img width="1856" height="902" alt="image" src="https://github.com/user-attachments/assets/161a1161-7e47-4ef2-ad0e-d1aa95a7d294" />
+
+## Interacties in de server.js
+Na het maken van de layout en templates ben ik verder gegaan met de interacties in de server.js. Hiervoor heb ik express-session geïnstalleerd met npm install express-session, zodat ik gebruikersinformatie tijdelijk kon opslaan in een sessie.
+
+Met deze sessie kan de website onthouden welke gebruiker is ingelogd. Dat is belangrijk voor de favorietenfunctie, omdat opgeslagen vacatures gekoppeld moeten worden aan de juiste gebruiker.
+
+Eerst heb ik de session middleware ingesteld in de server. Hierin geef ik onder andere een secret mee en zorg ik ervoor dat de sessie niet steeds opnieuw wordt opgeslagen als er niets verandert.
+
+Daarna heb ik de loginfunctie verder uitgewerkt. In de verwerkForm functie worden de ingevulde gegevens uit het formulier opgehaald, zoals het e-mailadres en wachtwoord. Vervolgens controleert de server in de database of deze gebruiker bestaat. Als de gegevens niet kloppen, krijgt de gebruiker een foutmelding te zien op de inlogpagina. Als de login wel klopt, wordt de gebruiker opgeslagen in de sessie en doorgestuurd naar de overzichtspagina.
+
+Op dezelfde manier heb ik ook de registratie verwerkt. Wanneer een nieuwe gebruiker zich registreert, worden de ingevulde gegevens opgeslagen in de database. Daarbij krijgt elke gebruiker ook direct een lege favorites array mee. Deze array gebruik ik later om de opgeslagen vacatures in bij te houden.
+
+Dit werd al eerst gedaan door een ander klasgenoot, maar de code was nog niet in de main en was nog niet compleet. Ik had het nodig om verder te gaan met mijn deel van mijn taak in de website, zo ik had het uiteindelijk overgenomen omdat mijn code werkte.
+
+<img width="910" height="741" alt="image" src="https://github.com/user-attachments/assets/e56da384-b103-4e91-9a7e-2137108b5cd6" />
+
+
+Daarna heb ik de routes gemaakt voor het toevoegen en verwijderen van favorieten.
+
+Met de route POST /favorites/add/:jobID kan een vacature worden toegevoegd aan de favorieten van de ingelogde gebruiker. Eerst controleer ik of er wel een gebruiker is ingelogd. Als dat niet zo is, wordt de gebruiker teruggestuurd naar de inlogpagina.
+
+Als de gebruiker wel is ingelogd, haal ik het user-id uit de sessie en het job-id uit de URL. Vervolgens gebruik ik updateOne() met $addToSet om de vacature toe te voegen aan de favorites array van die gebruiker. Ik heb hier bewust $addToSet gebruikt, zodat dezelfde vacature niet meerdere keren opgeslagen kan worden.
+
+Voor het verwijderen van een opgeslagen vacature heb ik de route POST /favorites/remove/:jobID gemaakt. Deze werkt bijna hetzelfde als het toevoegen, alleen gebruik ik hier $pull. Daarmee wordt het juiste job-id weer uit de favorites array gehaald.
+
+Tot slot heb ik een GET /favourites route gemaakt voor de favorietenpagina zelf. Ook hier controleer ik eerst of de gebruiker is ingelogd. Daarna haal ik de gegevens van die gebruiker op uit de gebruikersdatabase.
+
+In de favorites array van de gebruiker staan de id’s van opgeslagen vacatures. Deze zet ik om naar ObjectId, zodat ik ze kan gebruiken om de juiste vacatures op te zoeken in de vacaturedatabase. Met een query op _id: { $in: favoriteIds } haal ik vervolgens alle opgeslagen vacatures op.
+
+Deze vacatures stuur ik daarna door naar pages/favorites, zodat ze op de pagina getoond kunnen worden.
+<img width="884" height="692" alt="image" src="https://github.com/user-attachments/assets/5676a4c2-f881-4ee1-b36c-0198b2b4a42a" />
+
+
+Door dit onderdeel werkt de favorietenpagina niet meer alleen als design, maar ook echt als een interactieve functie waarbij gebruikers vacatures kunnen opslaan, terugzien en weer verwijderen. De data kun je terugzien in de mongodatabase bij elk account ook.
+<img width="1106" height="242" alt="image" src="https://github.com/user-attachments/assets/0c6e75c9-ffd1-4cba-9856-8744af77049c" />
+
+## Toggle functie voor de favorieten knop in de script.js
+Voor de favorieten knop heb ik een toggle functie gemaakt in de script.js. Deze zorgt ervoor dat een gebruiker een vacature kan toevoegen én verwijderen uit de favorieten, zonder dat de pagina opnieuw geladen hoeft te worden.
+
+Met DOMContentLoaded event, zorgt het dat de JavaScript pas wordt uitgevoerd wanneer de pagina volledig geladen is. Daarna selecteer ik alle knoppen met de class .favorite-btn en voeg ik daar een click event aan toe. Vervolgens stuur ik een POST request naar de server met fetch. De server verwerkt dit en stuurt een response terug.
+<img width="878" height="703" alt="image" src="https://github.com/user-attachments/assets/cc37f633-0f14-4ee1-b348-7ff5159f348a" />
+
+Als de actie succesvol is (data.success), dan wordt het getoggled en wordt de tekst ook verandert.
+
+Hierdoor krijgt de gebruiker direct visuele feedback zonder dat de pagina opnieuw geladen hoeft te worden.
