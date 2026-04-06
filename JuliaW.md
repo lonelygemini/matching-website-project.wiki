@@ -58,15 +58,14 @@ Later heb ik een if en else state gemaakt waarneer er jobs opgeslagen word dat h
 Het zijn ook verschillende soorten namen bij elk pagina, omdat elk pagina ook anders uit ziet. Zo is het fijner voor elk teamlid om verder te werken met hun eigen taak.
 
 ### Styles.css en de template
-In de styles.css heb ik de classes en divs van de favorites.ejs in de styles.css aangepast. Sommige elementen heb ik gegroepeerd in divs zodat het naast elkaar in de gird komt te staan en dat de sidebar visueel goed eruit ziet.
+In de styles.css heb ik de classes en divs van de favorites.ejs uitgewerkt en gestyled. Sommige elementen heb ik gegroepeerd in divs zodat ze netjes naast elkaar in de grid komen te staan en de sidebar er visueel duidelijk en overzichtelijk uitziet.
 
-Naast de algemene layout heb ik ook een aparte partial gemaakt, de bookmark-card.ejs. Deze partial zorgt ervoor dat elke opgeslagen vacature op dezelfde manier wordt weergegeven binnen de favorietenpagina.
+Naast de algemene layout heb ik ook een aparte partial gemaakt, namelijk bookmark-card.ejs. Deze partial zorgt ervoor dat elke opgeslagen vacature op dezelfde manier wordt weergegeven binnen de favorietenpagina. Hierdoor blijft de code overzichtelijk en kan ik dezelfde structuur makkelijk hergebruiken.
 
-<img width="1879" height="961" alt="image" src="https://github.com/user-attachments/assets/f1e581b1-1cad-4de4-b03c-d25d0b0aec77" />
-<img width="911" height="896" alt="image" src="https://github.com/user-attachments/assets/6578477e-e94a-4458-9e69-38b2400b206f" />
+<img width="1879" height="961" alt="image" src="https://github.com/user-attachments/assets/f1e581b1-1cad-4de4-b03c-d25d0b0aec77" /> <img width="911" height="896" alt="image" src="https://github.com/user-attachments/assets/6578477e-e94a-4458-9e69-38b2400b206f" />
 
+Omdat we de data van jobs al in de database hadden, moest ik ervoor zorgen dat de opgeslagen jobs alleen in de favorietenpagina verschijnen wanneer ze daadwerkelijk opgeslagen zijn via de zoekpagina.
 
-Terwijl we de data hadden in de database voor de jobs, moet de opgeslagen jobs pas in de favorieten pagina komen als het opgeslagen werd in de zoekpagina waar de originele jobs te vinden is. Om de bookmark-car.ejs te zien. heb ik templates gemaakt in de server.js om te zorgen dat de styling klopt.
+Om de bookmark-card.ejs goed te kunnen testen en zien hoe het eruit ziet, heb ik tijdelijk data meegegeven via de server.js. Zo kon ik controleren of de template en styling correct werken voordat ik het koppel aan echte opgeslagen data.
+
 <img width="1856" height="902" alt="image" src="https://github.com/user-attachments/assets/161a1161-7e47-4ef2-ad0e-d1aa95a7d294" />
-
-
