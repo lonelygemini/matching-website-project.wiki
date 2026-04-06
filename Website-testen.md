@@ -23,6 +23,7 @@ Tops:
 * Profiel werkt goed
 
 ## Test 2
+Door Julia Poort. Ik heb getest mijn zus van 20.
 
 Tips:
 * Een melding toevoegen bij het registratieformulier dat je nog een profielfoto kan invullen. 
