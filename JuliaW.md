@@ -114,3 +114,22 @@ Met DOMContentLoaded event, zorgt het dat de JavaScript pas wordt uitgevoerd wan
 Als de actie succesvol is (data.success), dan wordt het getoggled en wordt de tekst ook verandert.
 
 Hierdoor krijgt de gebruiker direct visuele feedback zonder dat de pagina opnieuw geladen hoeft te worden.
+
+## Errors in het process.
+Tijdens het maken van de favorietenfunctie ging niet alles in één keer goed. Vooral bij het koppelen van de frontend, backend en database liep ik tegen meerdere fouten aan. Juist daardoor heb ik wel beter geleerd hoe de code met elkaar samenwerkt.
+
+Eén van de eerste dingen waar ik tegenaan liep, was het werken met sessies. Voor de favorietenfunctie moest de website weten welke gebruiker is ingelogd, zodat opgeslagen vacatures ook echt aan de juiste persoon gekoppeld werden. In de uiteindelijke code wordt de gebruiker in de sessie opgeslagen met req.session.user, en die sessie wordt daarna op meerdere routes gebruikt, zoals bij inloggen, favorieten toevoegen, verwijderen en ophalen.
+
+Een fout die ik hierbij had, was dat de favorietenfunctie eerst niet goed werkte wanneer iemand niet was ingelogd. Dan moest de gebruiker eigenlijk doorgestuurd worden naar de inlogpagina, maar dat werkte niet altijd goed in combinatie met de knop en JavaScript. Uiteindelijk bleek dat de route voor het toevoegen van favorieten geen gewone redirect moest teruggeven, maar een JSON response, zodat de fetch() in de JavaScript dit goed kon verwerken. In de uiteindelijke code geeft /favorites/add/:jobID daarom res.status(401).json({ success: false }) terug als iemand niet is ingelogd, en bij succes res.json({ success: true, action: 'added' }).
+
+Ook het togglen van de knop gaf problemen. De knop moest van status veranderen wanneer een vacature werd opgeslagen of verwijderd. In de JavaScript wordt daarom eerst gekeken of de knop al de class active heeft. Daarna wordt via fetch de juiste route aangeroepen en pas als de response succesvol is, wordt de class aangepast en verandert ook de tekst van de knop. Dat werkte in het begin niet goed, maar in de uiteindelijke versie is dit opgelost.
+
+Daarnaast had ik stylingproblemen door het samenwerken in hetzelfde project. Omdat meerdere pagina’s dezelfde stylesheet gebruiken, konden classes of algemene stijlen ook per ongeluk invloed hebben op andere onderdelen van de website. In de uiteindelijke CSS is te zien dat er daarom aparte classes zijn gemaakt voor de favorietenpagina, zoals .favorites-page, .favorite-job-card, .favorite-job-card__actions en .favorite-btn.active, zodat de styling duidelijker gescheiden blijft van de rest.
+
+Ik liep ook tegen fouten aan bij het hergebruiken van templates. Voor de favorietenpagina heb ik gewerkt met een aparte bookmark-card.ejs partial, zodat elke opgeslagen vacature op dezelfde manier wordt weergegeven. Die partial laat onder andere de titel, datum, beschrijving, locatie, salaris en knoppen zien. In favorites.ejs wordt die partial daarna met een loop ingeladen voor alle opgeslagen jobs. Dat was eerst nog zoeken, maar uiteindelijk werkte deze opbouw juist overzichtelijker.
+
+Een ander leerpunt was dat de knop op de gewone vacaturekaart anders moest werken dan op de favorietenpagina. In kaartje.ejs wordt eerst gecontroleerd of er een gebruiker is ingelogd. Als dat niet zo is, ziet de gebruiker geen favorietenknop maar een link naar de inlogpagina. Daardoor wordt al eerder in de interface duidelijk wat wel en niet kan.
+
+Ook bij de detailpagina moest ik opletten dat de favorietenknop goed aansloot op de rest van het systeem. Daar staat ook een knop met favorite-btn en een data-id, zodat dezelfde JavaScript gebruikt kan worden om vacatures toe te voegen aan favorieten.
+
+Wat ik vooral uit deze fouten heb geleerd, is dat een functie pas echt goed werkt als de routes, sessies, templates en JavaScript allemaal goed op elkaar aansluiten. Vooral het verschil tussen een res.redirect() en een res.json() was voor mij een belangrijk inzicht, omdat dat direct invloed had op of de knop wel of niet goed werkte. Ook heb ik geleerd dat duidelijke classnamen en losse partials veel helpen om overzicht te houden wanneer je in een team aan dezelfde website werkt.
