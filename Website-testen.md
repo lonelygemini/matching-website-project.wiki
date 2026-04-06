@@ -55,5 +55,25 @@ Ik heb de website laten testen door Sebastiaan. Hij is 33 jaar, woont samen met 
 * Het systeem met inloggen en persoonlijke favorieten voelt als een echte applicatie
 * De layout van de job cards is overzichtelijk en prettig om te lezen
 
+# Test 4
+_Door Luna Verduijn_
+
+Ik heb de getest gedaan met mijn nicht van 22.
+
+**Tips:**
+- De profielfoto wordt niet weergegeven op de registratiepagina nadat deze is toegevoegd.
+- Het is niet duidelijk dat de knop in de hoek bedoeld is voor het schakelen tussen dark en light mode. Voeg hier een tekstlabel of toelichting aan toe.
+- Op de detailpagina wordt zowel Nederlands als Engels door elkaar gebruikt; zorg voor consistente taalgebruik.
+- De links in de footer werken niet en navigeren de gebruiker niet naar andere pagina’s.
+
+**Tops**
+- Gebruikersvriendelijke website.
+- De website ziet er mooi en overzichtelijk uit en is niet te druk.
+- Fijn dat de website ook goed werkt op je telefoon.
+- Goed dat je niet verder kunt als je bij het registreren nog niet alles hebt ingevuld.
+
+
+
+
 
 
