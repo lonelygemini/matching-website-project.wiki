@@ -4,7 +4,7 @@ Dit is mijn persoonlijke wikipagina. Hier vertel ik over wat ik heb gedaan in di
 
 Als eerst had ik deze GitHub gemaakt, genaamd matching-website-project. Meteen ging ik dan Julia Poort, Marèll Bouhof en Luna Verduijn uitnodigen zodat we kunnen samenwerken in GitHub. Omdat ik de admin van de repository ben en alleen admin rechten kan geven als ik een organisation binnen de Github maakt, moet ik op letten als er iets nodig is met de settings.
 
-<p align="center">
+<p>
   <img src="https://github.com/user-attachments/assets/d48d5e67-c42c-490e-b0c6-42e72231dbe7" width="700" alt="GitHub repository">
 </p>
 
