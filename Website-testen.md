@@ -22,6 +22,18 @@ Tops:
 * Geen onnodig veel tekst, dus het blijft overzichelijk
 * Profiel werkt goed
 
+## Test 2
+
+Tips:
+* Een melding toevoegen bij het registratieformulier dat je nog een profielfoto kan invullen. 
+* Bij de profielpagina nog een plek toevoegen waar je je profielfoto kan veranderen of wijzigen. 
+* De detailpagina zou wat mooier opgemaakt mogen worden
+
+Tops:
+* Het lijkt op een echte website
+* Het is duidelijk hoe hij werkt
+* Het is overzichtelijk
+* Goed dat je ook echt kan inloggen en dat overal de profielfoto ziet
 
 
 
