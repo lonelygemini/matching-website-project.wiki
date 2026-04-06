@@ -24,21 +24,15 @@ De lege cluster was gemaakt door Marell en zij heeft de .env gestuurd met de dat
 
 Eerst had ik de import route gemaakt zodat we de data voor de jobs krijgen in onze database. Ik kreeg daarna wel veel errors, niet van fouten, maar omdat ik toegang moest vragen om de user-agent toe te voegen en de user-ip om te weten of de gebruiker geen scammer is.
 
-<p align="center">
   <img src="https://github.com/user-attachments/assets/3cc4df92-3864-44cf-8409-efff1791d9f9" width="520" alt="CareerJet error">
-</p>
 
 Je import opties kan worden customized worden door de parameter values in te vullen in const url=
 
-<p align="center">
   <img src="https://github.com/user-attachments/assets/29b615f1-0200-4f48-a798-c743a84047dd" width="360" alt="Import opties">
-</p>
 
 Daarna heb ik een aparte pagina gemaakt waar je wanneer je erop komt dat het automatisch random data op pakt van CareerJet.
 
-<p align="center">
   <img src="https://github.com/user-attachments/assets/1016509c-d34f-4502-8890-8e03d45bdd7c" width="620" alt="CareerJet pagina">
-</p>
 
 # Van Design naar Code
 
@@ -56,7 +50,7 @@ Het logo bestaat uit een simpel tekstlogo gecombineerd met een icoon van twee sc
 
 Daarnaast zijn er twee variaties van het logo gemaakt: één met alleen het icoon en één met alleen de tekst. Deze varianten kunnen flexibel worden ingezet, afhankelijk van de context.
 
-<p align="center">
+<p>
   <img src="https://github.com/user-attachments/assets/de4a8a89-9339-476a-83c2-523ebd3d8634" width="280" alt="Icon only logo">
   <img src="https://github.com/user-attachments/assets/67b919d4-157d-47ce-9fa7-a48d8065f083" width="520" alt="Text only logo">
 </p>
@@ -65,26 +59,20 @@ Daarnaast zijn er twee variaties van het logo gemaakt: één met alleen het icoo
 
 Mijn taken is om aan de pagina te maken voor de favorieten en dat all het informatie in de database wordt opgeslagen. Via de wireframes en stylesheet, heb ik de pagina gemaakt.
 
-<p align="center">
+<p>
   <img src="https://github.com/user-attachments/assets/d3fe480f-c3f4-4a21-a477-f7283a0c32f6" width="430" alt="Wireframe 1">
   <img src="https://github.com/user-attachments/assets/322f2547-44b1-4fb1-baa3-79ee54307d4f" width="430" alt="Wireframe 2">
 </p>
 
 Eerst heb ik een nieuw .ejs file gemaakt voor de favorieten pagina. Daar heb ik de basis code geschreven wat er in de code moet. Voor de styles.css heb ik het in verschillende divs en/of classes gezet zodat het ook op de wireframe eruit ziet. De data is nog niet geplaatst in de pagina, want ik wachtte eerst op de template van de job card op de overzichtspagina.
 
-<p align="center">
   <img src="https://github.com/user-attachments/assets/70c4ff78-096b-4c49-960d-3068ecdd48eb" width="520" alt="Favorieten basis code">
-</p>
 
 Later heb ik een if en else state gemaakt waarneer er jobs opgeslagen word dat het tevoorschijn komt en wanneer het niet komt dat de tekst, 'Ben je nog op zoek naar een baan?' komt.
 
-<p align="center">
   <img src="https://github.com/user-attachments/assets/992882f5-68c0-4e66-9dee-f4c59ed9d419" width="360" alt="If else state">
-</p>
 
-<p align="center">
   <img src="https://github.com/user-attachments/assets/2724ea43-e47e-45cb-bd28-3a13b4fed096" width="700" alt="Lege favorietenpagina">
-</p>
 
 Het zijn ook verschillende soorten namen bij elk pagina, omdat elk pagina ook anders uit ziet. Zo is het fijner voor elk teamlid om verder te werken met hun eigen taak.
 
@@ -94,7 +82,7 @@ In de styles.css heb ik de classes en divs van de favorites.ejs uitgewerkt en ge
 
 Naast de algemene layout heb ik ook een aparte partial gemaakt, namelijk bookmark-card.ejs. Deze partial zorgt ervoor dat elke opgeslagen vacature op dezelfde manier wordt weergegeven binnen de favorietenpagina. Hierdoor blijft de code overzichtelijk en kan ik dezelfde structuur makkelijk hergebruiken.
 
-<p align="center">
+<p>
   <img src="https://github.com/user-attachments/assets/f1e581b1-1cad-4de4-b03c-d25d0b0aec77" width="520" alt="Styles.css">
   <img src="https://github.com/user-attachments/assets/6578477e-e94a-4458-9e69-38b2400b206f" width="300" alt="bookmark-card.ejs">
 </p>
@@ -103,9 +91,7 @@ Omdat we de data van jobs al in de database hadden, moest ik ervoor zorgen dat d
 
 Om de bookmark-card.ejs goed te kunnen testen en zien hoe het eruit ziet, heb ik tijdelijk data meegegeven via de server.js. Zo kon ik controleren of de template en styling correct werken voordat ik het koppel aan echte opgeslagen data.
 
-<p align="center">
   <img src="https://github.com/user-attachments/assets/161a1161-7e47-4ef2-ad0e-d1aa95a7d294" width="650" alt="Test data server.js">
-</p>
 
 ## Interacties in de server.js
 
@@ -121,9 +107,7 @@ Op dezelfde manier heb ik ook de registratie verwerkt. Wanneer een nieuwe gebrui
 
 Dit werd al eerst gedaan door een ander klasgenoot, maar de code was nog niet in de main en was nog niet compleet. Ik had het nodig om verder te gaan met mijn deel van mijn taak in de website, zo ik had het uiteindelijk overgenomen omdat mijn code werkte.
 
-<p align="center">
   <img src="https://github.com/user-attachments/assets/e56da384-b103-4e91-9a7e-2137108b5cd6" width="520" alt="Session code">
-</p>
 
 Daarna heb ik de routes gemaakt voor het toevoegen en verwijderen van favorieten.
 
@@ -139,15 +123,11 @@ In de favorites array van de gebruiker staan de id’s van opgeslagen vacatures.
 
 Deze vacatures stuur ik daarna door naar pages/favorites, zodat ze op de pagina getoond kunnen worden.
 
-<p align="center">
   <img src="https://github.com/user-attachments/assets/5676a4c2-f881-4ee1-b36c-0198b2b4a42a" width="520" alt="Routes favorieten">
-</p>
 
 Door dit onderdeel werkt de favorietenpagina niet meer alleen als design, maar ook echt als een interactieve functie waarbij gebruikers vacatures kunnen opslaan, terugzien en weer verwijderen. De data kun je terugzien in de mongodatabase bij elk account ook.
 
-<p align="center">
   <img src="https://github.com/user-attachments/assets/0c6e75c9-ffd1-4cba-9856-8744af77049c" width="600" alt="MongoDB favorites data">
-</p>
 
 ## Toggle functie voor de favorieten knop in de script.js
 
@@ -155,9 +135,7 @@ Voor de favorieten knop heb ik een toggle functie gemaakt in de script.js. Deze 
 
 Met DOMContentLoaded event, zorgt het dat de JavaScript pas wordt uitgevoerd wanneer de pagina volledig geladen is. Daarna selecteer ik alle knoppen met de class .favorite-btn en voeg ik daar een click event aan toe. Vervolgens stuur ik een POST request naar de server met fetch. De server verwerkt dit en stuurt een response terug.
 
-<p align="center">
   <img src="https://github.com/user-attachments/assets/cc37f633-0f14-4ee1-b348-7ff5159f348a" width="500" alt="Toggle functie script.js">
-</p>
 
 Als de actie succesvol is (data.success), dan wordt het getoggled en wordt de tekst ook verandert.
 
