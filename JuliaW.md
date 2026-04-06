@@ -50,5 +50,23 @@ Mijn taken is om aan de pagina te maken voor de favorieten en dat all het inform
 Eerst heb ik een nieuw .ejs file gemaakt voor de favorieten pagina. Daar heb ik de basis code geschreven wat er in de code moet. Voor de styles.css heb ik het in verschillende divs en/of classes gezet zodat het ook op de wireframe eruit ziet. De data is nog niet geplaatst in de pagina, want ik wachtte eerst op de template van de job card op de overzichtspagina.
 <img width="967" height="790" alt="image" src="https://github.com/user-attachments/assets/70c4ff78-096b-4c49-960d-3068ecdd48eb" />
 
+Later heb ik een if en else state gemaakt waarneer er jobs opgeslagen word dat het tevoorschijn komt en wanneer het niet komt dat de tekst, 'Ben je nog op zoek naar een baan?' komt.
+<img width="820" height="277" alt="image" src="https://github.com/user-attachments/assets/992882f5-68c0-4e66-9dee-f4c59ed9d419" />
+<img width="1882" height="577" alt="image" src="https://github.com/user-attachments/assets/2724ea43-e47e-45cb-bd28-3a13b4fed096" />
+
+
+Het zijn ook verschillende soorten namen bij elk pagina, omdat elk pagina ook anders uit ziet. Zo is het fijner voor elk teamlid om verder te werken met hun eigen taak.
+
+### Styles.css en de template
+In de styles.css heb ik de classes en divs van de favorites.ejs in de styles.css aangepast. Sommige elementen heb ik gegroepeerd in divs zodat het naast elkaar in de gird komt te staan en dat de sidebar visueel goed eruit ziet.
+
+Naast de algemene layout heb ik ook een aparte partial gemaakt, de bookmark-card.ejs. Deze partial zorgt ervoor dat elke opgeslagen vacature op dezelfde manier wordt weergegeven binnen de favorietenpagina.
+
+<img width="1879" height="961" alt="image" src="https://github.com/user-attachments/assets/f1e581b1-1cad-4de4-b03c-d25d0b0aec77" />
+<img width="911" height="896" alt="image" src="https://github.com/user-attachments/assets/6578477e-e94a-4458-9e69-38b2400b206f" />
+
+
+Terwijl we de data hadden in de database voor de jobs, moet de opgeslagen jobs pas in de favorieten pagina komen als het opgeslagen werd in de zoekpagina waar de originele jobs te vinden is. Om de bookmark-car.ejs te zien. heb ik templates gemaakt in de server.js om te zorgen dat de styling klopt.
+<img width="1856" height="902" alt="image" src="https://github.com/user-attachments/assets/161a1161-7e47-4ef2-ad0e-d1aa95a7d294" />
 
 
