@@ -52,9 +52,13 @@ Nu de HTML en de verbinding met de database af zijn, ben ik verder gegaan met de
 We dachten dat alles goed was samengevoegd, maar er ging toch weer iets mis met de filterpagina. In de main-branch was het stukje JavaScript eindelijk goed opgehaald, maar het probleem zat in de server.js. Daardoor kon ik niet meer op meerdere dingen tegelijk filteren.
 Met hulp van ChatGPT heb ik gevonden waar de fout zat.
 
+<img width="681" height="152" alt="Scherm­afbeelding 2026-04-06 om 16 48 28" src="https://github.com/user-attachments/assets/485ae2b9-8e51-481b-85e3-a4b08064128d" />
+
+Er was iets mis gegaan bij het renderen, Bij het stukje search moest ik een **|| ""** toevoegen.
+
+
 <img width="681" height="152" alt="Scherm­afbeelding 2026-04-06 om 16 43 19" src="https://github.com/user-attachments/assets/851b21bd-6240-4bd3-b5d7-6e172e2fa201" />
 
-Er was iets mis gegaan bij het renderen.
 
 Alleen lukte het ons niet om de laatste code te committen. Daarna hebben we advies gevraagd aan Ivo. Hij gaf aan dat we de laatste fout beter niet konden oplossen, omdat de kans bestond dat het probleem erger zou worden.
 
