@@ -46,6 +46,10 @@ Nu de HTML en de verbinding met de database af zijn, ben ik verder gegaan met de
 
 <img width="1468" height="807" alt="Scherm­afbeelding 2026-03-19 om 00 56 47" src="https://github.com/user-attachments/assets/38afa875-5e4e-4439-8f32-25a9445256b1" />
 
+# Week 8
+***
+
+
 
 
 
