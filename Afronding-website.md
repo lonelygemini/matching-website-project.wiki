@@ -14,9 +14,11 @@ We hebben heel veel classes gebruikt. Nou is dit natuurlijk heel vaak ook nodig 
 We begrepen nog niet heel goed hoe MongoDB werkte. Hierdoor hebben we perongeluk in 2 databases gewerkt. (Julia P) In de database Users voor alle gebruikers en (Marell, Luna, Julia W) in de database jobs voor de gegevens van de API. We hebben dit voor nu zo gelaten, omdat we later in het project er pas achter kwamen. We zouden heel veel dingen opnieuw moeten doen om dit weer te laten werken. Voor de volgende keer weten we wat we moeten doen, dus we hebben er wel van geleerd. 
 
 **ESlint op html en css**
+Wij hebben nu een ESlint op de javascript gezet, hierdoor ziet de code er netjes en georganiseerd uit. Dit willen wij ook verbeteren op de html en css. Marèll heeft dit willen proberen, maar vanwege de tijdsnoot van de laatste week hebben we besloten dat alleen de javascript voor nu goed is. We hebben wel over de rules van html al nagedacht, deze staan in de config. Marèll heeft wel de html door W3validator gehaald, hier kregen we als enige een fout dat we 2 keer een header hebben. Dit komt omdat we in de partials ook openen en sluiten met header, dit is uiteraard niet de bedoeling. Helaas hadden we alle code al af en opgeslagen en hebben we dit niet meer kunnen aanpassen.  In de toekomst zouden we zeker de html en css ook bekijken en errors oplossen. 
 
 
 **Filterfunctie op titel**
+Het is nu nog niet mogelijk om te filteren op job titels, zoals PHP developer, NET developer, UX designer etc. Dit hadden we nog willen toevoegen, maar hadden we helaas geen tijd voor. 
 
 
 **Profielfoto op registratie**
@@ -28,6 +30,7 @@ We hebben nu gebruik gemaakt van bcrypt en hash. Op deze manier kan je het echte
 Als we de website live zouden zetten, dan zouden we natuurlijk ook denken aan https. Nu werken we in http en dat is prima voor tijdens het bouwen van de website. Volgensmij gebeurt dit bij veel hostingpartijen automatisch..? Maar dat weet ik niet zeker. Https zorgt ervoor dat als iemand de data onderschept, ze alleen onleesbare tekst zien. 
 
 **Detail uitgelicht vacatures**
+Op de detailpagina staat nu 1 uitgelichte vacature in plaats van 5, eerst waren dit er wel 5. Maar na de laatste merging is dit helaas aangepast. Als we meer tijd hadden hebben we dit willen aanpassen. 
 
 **Dark/Light mode**
 De dark/light mode werkt, alleen nog niet zoals we willen. Als je naar een andere pagina gaat dan valt hij weer weg. We zouden dit ook graag nog willen aanpassen. 
