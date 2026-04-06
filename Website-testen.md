@@ -71,6 +71,7 @@ Ik heb de getest gedaan met mijn nicht van 22.
 - De website ziet er mooi en overzichtelijk uit en is niet te druk.
 - Fijn dat de website ook goed werkt op je telefoon.
 - Goed dat je niet verder kunt als je bij het registreren nog niet alles hebt ingevuld.
+- De website laad snel.
 
 
 
