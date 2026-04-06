@@ -38,7 +38,7 @@ Tops:
 
 ## Test 3
 
-Door Julia Wang
+_Door Julia Wang_
 
 Ik heb de website laten testen door Sebastiaan. Hij is 33 jaar, woont samen met mijn zus en heeft al werkervaring, maar staat open voor nieuwe kansen. Hierdoor kon hij de website testen vanuit het perspectief van iemand die gericht zoekt naar een nieuwe baan.
 
