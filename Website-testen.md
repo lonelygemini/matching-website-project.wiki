@@ -36,5 +36,24 @@ Tops:
 * Het is overzichtelijk
 * Goed dat je ook echt kan inloggen en dat overal de profielfoto ziet
 
+## Test 3
+
+Door Julia Wang
+
+Ik heb de website laten testen door Sebastiaan. Hij is 33 jaar, woont samen met mijn zus en heeft al werkervaring, maar staat open voor nieuwe kansen. Hierdoor kon hij de website testen vanuit het perspectief van iemand die gericht zoekt naar een nieuwe baan.
+
+**Tips:**
+* De favorietenpagina werkt goed, maar hij miste een manier om makkelijk terug te navigeren naar het overzicht
+* Bij het verwijderen van favorieten is er geen bevestiging, waardoor het per ongeluk kan gebeuren
+* Er is wel een Delete Account knop, maar hij vindt het fijn dat er een Uitlog funtie komt als iemand anders wilt inloggen
+
+**Tops:**
+* De website ziet er professioneel en rustig uit
+* De structuur is duidelijk en makkelijk te begrijpen
+* Het opslaan van favorieten werkt logisch zodra je het doorhebt
+* De pagina’s laden snel en reageren goed
+* Het systeem met inloggen en persoonlijke favorieten voelt als een echte applicatie
+* De layout van de job cards is overzichtelijk en prettig om te lezen
+
 
 
