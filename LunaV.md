@@ -46,6 +46,16 @@ Nu de HTML en de verbinding met de database af zijn, ben ik verder gegaan met de
 
 <img width="1468" height="807" alt="Scherm­afbeelding 2026-03-19 om 00 56 47" src="https://github.com/user-attachments/assets/38afa875-5e4e-4439-8f32-25a9445256b1" />
 
+# Week 6
+***
+Searchbar toegevoegd aan de code en alle filter opties laten werken en ook een price range proberen toe te voegen maar dat lukte niet en uitleggen waarom.
+
+
+# Week 7
+***
+Responsive gemaakt en error pagina gemaakt. En in en uitklap menu er van gemaakt met 2 jobcards uitklap en 3 jobcards inklap.
+
+
 # Week 8
 ***
 
