@@ -93,6 +93,8 @@ Met "sidebar collapsed" heb ik de pagina gestijld als het menu ingeklapt is.
 
 Daarna heb ik de pagina responsive gemaakt, dit was niet heel moeilijk aangezien ik met het vak Frontend Development ook heel veel bezig ben geweest met het responsive maken van schermen.
 
+Aan het einde van de week klopte er weer helemaal niks op de filterpagina na het mergen, dus toen heb ik alles weer opnieuw moeten stijlen.
+
 
 # Week 8
 ***
