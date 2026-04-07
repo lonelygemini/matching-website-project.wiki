@@ -33,6 +33,7 @@
 * Filteren detail pagina
 * Footer (partials)
 * Eigen pagina templates (ejs)
+* 404 not found pagina
 
 ## Julia W:
 * Favorieten opslaan
