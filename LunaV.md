@@ -120,6 +120,13 @@ Aan het einde heb ik met lighthouse mijn pagina gecontroleerd en daar kwam geluk
 
 <img width="600" height="801" alt="Scherm­afbeelding 2026-04-07 om 11 09 55" src="https://github.com/user-attachments/assets/b5f2cb72-e2a0-413f-8ca3-064c857e2e9a" />
 
+# Zelfreflectie
+
+Over het algemeen ben ik tevreden met het eindresultaat. Het ziet er goed uit en de belangrijkste dingen werken. Wel vind ik het jammer dat sommige functies niet helemaal goed werken. Tijdens het mergen kwamen we namelijk veel problemen tegen, en dat heeft invloed gehad op wat we uiteindelijk konden afmaken.
+
+Als ik terugkijk, had ik een paar dingen anders kunnen doen. Zo had ik mijn wiki beter moeten bijhouden. Dat vergat ik vaak omdat ik druk bezig was met de code en daardoor zag ik de persoonlijke wiki een beetje over het hoofd. Ook had ik Marell in het begin meer kunnen helpen met de basisopmaak van de website. Daarnaast heb ik geleerd dat ik minder snel in paniek moet raken als iets niet werkt. Het is beter om rustig stap voor stap door de code te gaan, want uiteindelijk komt het meestal wel goed.
+
+De samenwerking ging gelukkig heel goed. We konden makkelijk overleggen en elkaar helpen, en dat maakte het werken een stuk fijner.
 
 
 
