@@ -48,12 +48,33 @@ Nu de HTML en de verbinding met de database af zijn, ben ik verder gegaan met de
 
 # Week 6
 ***
-Searchbar toegevoegd aan de code en alle filter opties laten werken en ook een price range proberen toe te voegen maar dat lukte niet en uitleggen waarom.
+
+In week 6 heb ik de opmaak van de filterpagina afgerond. Daarnaast heb ik ervoor gezorgd dat de filterfunctionaliteit werkte in mijn server.js. In het begin was dit best een uitdaging, maar uiteindelijk is het gelukt. 
+
+<img width="602" height="297" alt="Scherm­afbeelding 2026-04-07 om 11 37 25" src="https://github.com/user-attachments/assets/d5157265-75b2-4ab6-b5a0-76a2dd1bf69d" />
+
+Ik heb gebruik gemaakt van array, if/else, query.
+
+
+Ik wilde ook een price range toevoegen aan de filterbalk, maar dat werkte helaas niet. Ik begreep eerst niet waar het probleem zat, dus heb ik mijn database laten nakijken. Daar bleek de oorzaak te liggen: de prijzen en de minimum- en maximumwaarden werden als strings opgeslagen in plaats van als numbers. Hierdoor reageerde mijn code in server.js niet zoals verwacht.
+
+Om dit op te lossen, had ik alle prijswaarden in de database moeten aanpassen van bijvoorbeeld “€700” naar “700”, zodat ze als numerieke waarden worden herkend. Omdat dit mogelijk fouten zou kunnen veroorzaken in de code van mijn teamgenoten, en omdat ik nog andere taken had, heb ik besloten dit probleem voorlopig te laten liggen.
+
+<img width="923" height="297" alt="Scherm­afbeelding 2026-04-07 om 11 32 13" src="https://github.com/user-attachments/assets/63bf1403-8df5-44d8-8557-6f81b2b16852" />
+
+Daarna moest ik nog de searchbar van Marell haar overzichtspagina toevoegen aan mijn filterpagina. Dit verliep niet zonder problemen. Toen ik de code overnam, kreeg ik direct een error en werkte de hele filterpagina niet meer.
+
+Dit probleem bleek opnieuw in de server.js te zitten, waarschijnlijk doordat er dubbele code in stond. Samen met Marell heb ik dit opgelost door beide pagina’s in één app.get te verwerken. Vervolgens heb ik mijn bestaande server.js-code van de filterpagina samengevoegd met de code van de searchbar.
+
+Na deze aanpassingen werkte alles gelukkig weer.
+
+<img width="602" height="27" alt="Scherm­afbeelding 2026-04-07 om 11 41 36" src="https://github.com/user-attachments/assets/93765529-8111-4b3e-8e9e-38c4e333e411" />
 
 
 # Week 7
 ***
 Responsive gemaakt en error pagina gemaakt. En in en uitklap menu er van gemaakt met 2 jobcards uitklap en 3 jobcards inklap.
+ 
 
 
 # Week 8
@@ -75,6 +96,10 @@ Alleen lukte het ons niet om de laatste code te committen. Daarna hebben we advi
 De code op GitHub is daarom helaas nog niet helemaal zoals ik het zou willen.
 
 Update: Hij doet het ineens weer. Bij ons heeft github veel moeite met het inladen van nieuwe code in de main en dan kan het het heel lang duren voordat een bepaalde functie weer werkt.
+
+Aan het einde heb ik met lighthouse mijn pagina gecontroleerd en daar kwam gelukkig een hoge score uit.
+
+<img width="600" height="801" alt="Scherm­afbeelding 2026-04-07 om 11 09 55" src="https://github.com/user-attachments/assets/b5f2cb72-e2a0-413f-8ca3-064c857e2e9a" />
 
 
 
