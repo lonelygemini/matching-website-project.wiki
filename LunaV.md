@@ -70,11 +70,28 @@ Na deze aanpassingen werkte alles gelukkig weer.
 
 <img width="602" height="27" alt="Scherm­afbeelding 2026-04-07 om 11 41 36" src="https://github.com/user-attachments/assets/93765529-8111-4b3e-8e9e-38c4e333e411" />
 
+<img width="670" height="381" alt="Scherm­afbeelding 2026-04-07 om 11 45 32" src="https://github.com/user-attachments/assets/3605fd42-99ea-420f-bf56-ebea3edff942" />
+
 
 # Week 7
 ***
-Responsive gemaakt en error pagina gemaakt. En in en uitklap menu er van gemaakt met 2 jobcards uitklap en 3 jobcards inklap.
- 
+
+In week 7 heb ik de filterbalk omgebouwd tot een in- en uitklapbaar menu. Wanneer het menu is ingeklapt, worden er drie jobcards weergegeven. Als het menu wordt uitgeklapt, worden er twee jobcards getoond, zodat de beschikbare ruimte visueel beter eruit ziet.
+
+Met behulp van een onclick-event heb ik deze functionaliteit gekoppeld aan JavaScript. Hiervoor heb ik de volgende functie gebruikt, die een class op de layout aanpast zodat het menu kan in- en uitklappen: 
+
+function toggleSidebar() {
+  const layout = document.getElementById('mainLayout')
+  layout.classList.toggle('sidebar-collapsed')
+}
+
+<img width="798" height="78" alt="Scherm­afbeelding 2026-04-07 om 11 48 24" src="https://github.com/user-attachments/assets/9e2440be-42c7-491c-8173-f1cd69d4a830" />
+
+<img width="413" height="488" alt="Scherm­afbeelding 2026-04-07 om 11 52 17" src="https://github.com/user-attachments/assets/e50317e2-ebde-4863-a887-bec853a2805f" />
+
+Met "sidebar collapsed" heb ik de pagina gestijld als het menu ingeklapt is.
+
+Daarna heb ik de pagina responsive gemaakt, dit was niet heel moeilijk aangezien ik met het vak Frontend Development ook heel veel bezig ben geweest met het responsive maken van schermen.
 
 
 # Week 8
