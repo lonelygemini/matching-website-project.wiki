@@ -49,11 +49,15 @@ Nu de HTML en de verbinding met de database af zijn, ben ik verder gegaan met de
 # Week 6
 ***
 
+Aan het begin van de week zijn we opnieuw gestart met het samenvoegen van onze code. Zoals wel vaker bracht dit de nodige problemen met zich mee. Zo werkten onder andere de verwijderknop en de functie om iets aan favorieten toe te voegen ineens niet meer. Dit kwam door req.session.user. Doordat deze niet overal op dezelfde manier werd gebruikt, ontstonden er fouten. Dit is uiteindelijk opgelost door Julia P.
+
 In week 6 heb ik de opmaak van de filterpagina afgerond. Daarnaast heb ik ervoor gezorgd dat de filterfunctionaliteit werkte in mijn server.js. In het begin was dit best een uitdaging, maar uiteindelijk is het gelukt. 
 
 <img width="602" height="297" alt="Scherm­afbeelding 2026-04-07 om 11 37 25" src="https://github.com/user-attachments/assets/d5157265-75b2-4ab6-b5a0-76a2dd1bf69d" />
 
 Ik heb gebruik gemaakt van array, if/else, query.
+
+Ik maak een query object waarmee ik dynamisch filters toevoeg op basis van de input van de gebruiker. Voor de zoekfunctie gebruik ik een $or met regex zodat er gezocht wordt in meerdere velden zoals titel, locatie en bedrijf. Daarna gebruik ik een aggregation pipeline, waarin $match de filtering doet en $addFields een datum omzet zodat ik kan sorteren. Afhankelijk van de gekozen sorteeroptie voeg ik een $sort stap toe. Uiteindelijk haal ik de data op met aggregate() en zet ik het resultaat om naar een array met .toArray().
 
 
 Ik wilde ook een price range toevoegen aan de filterbalk, maar dat werkte helaas niet. Ik begreep eerst niet waar het probleem zat, dus heb ik mijn database laten nakijken. Daar bleek de oorzaak te liggen: de prijzen en de minimum- en maximumwaarden werden als strings opgeslagen in plaats van als numbers. Hierdoor reageerde mijn code in server.js niet zoals verwacht.
