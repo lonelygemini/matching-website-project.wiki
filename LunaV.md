@@ -102,6 +102,8 @@ Daarna heb ik de pagina responsive gemaakt, dit was niet heel moeilijk aangezien
 
 Aan het einde van de week klopte er weer helemaal niks op de filterpagina na het mergen, dus toen heb ik alles weer opnieuw moeten stijlen.
 
+Ik heb vrijwel elke week mijn filterpagina weer moet aanpassen/opnieuw stijlen, elke x als er aan het eind van de week gemerged werd was mijn pagina weer helemaal veranderd.
+
 
 # Week 8
 ***
