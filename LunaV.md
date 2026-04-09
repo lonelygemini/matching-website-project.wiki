@@ -127,6 +127,13 @@ Aan het einde heb ik met lighthouse mijn pagina gecontroleerd en daar kwam geluk
 
 <img width="600" height="801" alt="Scherm­afbeelding 2026-04-07 om 11 09 55" src="https://github.com/user-attachments/assets/b5f2cb72-e2a0-413f-8ca3-064c857e2e9a" />
 
+**Competentie**
+
+<img width="465" height="636" alt="Scherm­afbeelding 2026-04-09 om 13 47 15" src="https://github.com/user-attachments/assets/37209413-dc3d-4808-beda-09fa1a551ad7" />
+
+<img width="465" height="306" alt="Scherm­afbeelding 2026-04-09 om 13 47 33" src="https://github.com/user-attachments/assets/b59370b8-8ad2-4032-924b-0a978d4574d0" />
+
+
 # Zelfreflectie
 
 Over het algemeen ben ik tevreden met het eindresultaat. Het ziet er goed uit en de belangrijkste dingen werken. Wel vind ik het jammer dat sommige functies niet helemaal goed werken. Tijdens het mergen kwamen we namelijk veel problemen tegen, en dat heeft invloed gehad op wat we uiteindelijk konden afmaken.
